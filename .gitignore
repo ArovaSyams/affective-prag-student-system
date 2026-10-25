@@ -1,0 +1,37 @@
+# Raw & processed datasets (large binary/media files)
+dataset/
+data/
+*.npy
+*.npz
+*.mp4
+*.wav
+
+# Model checkpoints & artifacts
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS files
+Thumbs.db
+.DS_Store
