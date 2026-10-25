@@ -181,7 +181,7 @@ def main() -> None:
     assert (mask_df.groupby("fold").size() == 128).all(), "Expected 128 masking pairs per fold"
 
     # 5. PyTorch DataLoader batch test
-    train_loader, val_loader, test_loader, class_weights = create_fold_dataloaders(
+    train_loader, val_loader, test_loader, mask_loader, class_weights = create_fold_dataloaders(
         test_fold=0, batch_size=16, num_workers=0, multi_frame_eval=True
     )
     tr_batch = next(iter(train_loader))
