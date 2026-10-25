@@ -3,6 +3,8 @@ dataset/
 data/
 *.npy
 *.npz
+*.tar
+*.tar.gz
 *.mp4
 *.wav
 
