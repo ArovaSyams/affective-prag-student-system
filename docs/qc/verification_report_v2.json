@@ -1,0 +1,73 @@
+{
+  "status": "PASSED_ALL_CHECKS",
+  "total_samples": 1440,
+  "face_tensors_valid": 1440,
+  "acoustic_tensors_valid": 1440,
+  "nan_or_inf_tensors": 0,
+  "face_detect_ok_count": 1440,
+  "face_detect_methods": {
+    "mediapipe": 1440
+  },
+  "qc_flag_breakdown": {
+    "OK": 1440
+  },
+  "zero_actor_leakage_all_6_folds": true,
+  "mean_logmel_db_by_emotion": {
+    "angry": -57.59,
+    "calm": -69.33,
+    "disgust": -62.31,
+    "fearful": -65.19,
+    "happy": -64.94,
+    "neutral": -72.95,
+    "sad": -68.19,
+    "surprised": -68.51
+  },
+  "mean_rms_db_by_emotion": {
+    "angry": -26.92,
+    "calm": -46.19,
+    "disgust": -38.55,
+    "fearful": -31.65,
+    "happy": -32.92,
+    "neutral": -43.13,
+    "sad": -41.44,
+    "surprised": -35.26
+  },
+  "masking_test_pairs_total": 768,
+  "masking_test_pairs_per_fold": {
+    "0": 128,
+    "1": 128,
+    "2": 128,
+    "3": 128,
+    "4": 128,
+    "5": 128
+  },
+  "dataloader_train_face_shape": [
+    16,
+    3,
+    224,
+    224
+  ],
+  "dataloader_eval_face_shape": [
+    16,
+    5,
+    3,
+    224,
+    224
+  ],
+  "dataloader_acoustic_shape": [
+    16,
+    3,
+    224,
+    224
+  ],
+  "class_weights_fold0": [
+    1.875,
+    0.9375,
+    0.9375,
+    0.9375,
+    0.9375,
+    0.9375,
+    0.9375,
+    0.9375
+  ]
+}

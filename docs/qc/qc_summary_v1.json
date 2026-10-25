@@ -1,0 +1,19 @@
+{
+  "total_samples": 1440,
+  "haar_detected_mid_count": 1440,
+  "haar_fallback_count": 0,
+  "haar_multi_face_count": 5,
+  "mp_detected_raw_mid_count": 1440,
+  "mp_detected_crop_count": 1440,
+  "mean_iou_haar_vs_mp": 0.8056,
+  "min_iou_haar_vs_mp": 0.5069,
+  "low_iou_below_0_5_count": 0,
+  "sharpness_laplacian_min": 59.56,
+  "sharpness_laplacian_median": 281.25,
+  "sharpness_laplacian_mean": 317.83,
+  "acoustic_valid_count": 1440,
+  "total_flagged_count": 0,
+  "flag_reasons_breakdown": {
+    "OK": 1440
+  }
+}
