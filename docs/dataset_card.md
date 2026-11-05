@@ -9,7 +9,7 @@
 
 ---
 
-## 2. Integrated Labeling Schema (M1 $\rightarrow$ M2 GSW $\rightarrow$ M5 Teacher Dashboard)
+## 2. Integrated Labeling Schema (M1 $\rightarrow$ M2 GSW $\rightarrow$ M3 Local RAG $\rightarrow$ M4 Teacher Dashboard)
 
 Each sample is annotated across four hierarchical representation levels to bridge low-level multimodal perception (Module 1: CvT + MS-CAM) with high-level longitudinal episodic memory (Module 2: Generative Semantic Workspace):
 

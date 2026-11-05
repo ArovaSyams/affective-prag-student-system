@@ -33,6 +33,7 @@ else:
 
 PROCESSED_V1_DIR: Path = PROJECT_ROOT / "data" / "processed_dataset"
 PROCESSED_V2_DIR: Path = PROJECT_ROOT / "data" / "processed_v2"
+LOCAL_MEMORY_DIR: Path = PROJECT_ROOT / "data" / "local_memory"
 DOCS_DIR: Path = PROJECT_ROOT / "docs"
 QC_DIR: Path = DOCS_DIR / "qc"
 EXPERIMENTS_DIR: Path = PROJECT_ROOT / "experiments"
@@ -78,7 +79,7 @@ FMAX: float = 8000.0
 N_MFCC: int = 40
 
 # ==============================================================================
-# 4. INTEGRATED LABEL SCHEMA (M1 -> M2 GSW -> M5 Teacher Dashboard)
+# 4. INTEGRATED LABEL SCHEMA (M1 -> M2 GSW -> M3 Local RAG -> M4 Dashboard)
 # ==============================================================================
 @dataclass(frozen=True)
 class AffectLabelInfo:

@@ -1,39 +1,30 @@
-# Konteks Proyek: Affective PRAG Student System (Tesis S1)
+# Konteks Proyek: Affective-Episodic RAG Student System (Tesis S1)
 
-Implementasi nyata (bukan blueprint) dari makalah "Affective-Based Encrypted RAG System Architecture"
-(teks asli TR: `docs/makalah_teks_asli_TR.txt`, diagram: `docs/arsitektur_makalah.png`).
+Implementasi nyata sistem **Affective-Based Episodic RAG** untuk pemantauan pedagogis siswa reguler secara lokal (diadaptasi dari makalah *"Affective-Based Encrypted RAG System Architecture"*, teks asli TR: `docs/makalah_teks_asli_TR.txt`, diagram: `docs/arsitektur_makalah.png`).
 
-## Batasan cakupan (WAJIB)
-- Sistem HANYA untuk **siswa reguler**. Jangan masukkan konteks ABK/ASD/ADHD/disleksia/NDD ke data,
-  label, prompt LLM, nama variabel, maupun klaim evaluasi.
-- Arsitektur & modul tetap mengikuti makalah. "Atipik duygu durum vektörü" -> `affective_state_vector`.
-- Output sistem = pemantauan afektif-pedagogis untuk guru (human-in-the-loop), BUKAN diagnosis klinis.
-- Motivasi MS-CAM untuk siswa reguler: emotion masking (wajah tenang, suara tegang).
+## Batasan Cakupan & Arahan Dosen Pembimbing (WAJIB)
+- Sistem HANYA untuk **siswa reguler**. Jangan masukkan konteks ABK/ASD/ADHD/disleksia/NDD ke data, label, prompt LLM, nama variabel, maupun klaim evaluasi.
+- "Atipik duygu durum vektörü" -> `affective_state_vector`.
+- Output sistem = pemantauan afektif-pedagogis untuk guru (*human-in-the-loop*), BUKAN diagnosis klinis.
+- Motivasi MS-CAM untuk siswa reguler: *emotion masking / display rules* (wajah tenang, suara tegang).
+- **Penyederhanaan Arsitektur (Hasil Bimbingan Dosen, 2026-11-05):** Karena dataset yang digunakan adalah data terbuka di internet (RAVDESS) + simulasi kelas, dan seluruh memori/vektor disimpan **100% di lokal** (`data/local_memory/`, tidak di-store ke cloud), maka modul enkripsi **PRAG (CKKS/Encrypted HNSW)** dan **Differential Privacy (DPSparseVoteRAG)** **DIHAPUS/TIDAK DIGUNAKAN**. Sistem berfokus penuh pada akurasi pengenalan afektif multimodal (M1), memori episodik longitudinal GSW lokal (M2), Local Affective-Episodic RAG (M3), dan Dasbor Guru lokal (M4).
 
-## Modul
-- **M1** Pengenalan emosi multimodal: CvT (wajah + Mel-spec/MFCC) + fusi MS-CAM/AFF -> vektor afektif.
-  Ref: Wang dkk. 2025 (Appl. Sci. 15(6):3083); `microsoft/cvt-13`; `YimianDai/open-aff`.
-- **M2** Memori episodik GSW: Operator (neokortikal) + Reconciler (hipokampal) -> ringkasan per entitas.
-  Ref: arXiv 2511.07587; `roychowdhuryresearch/gsw-memory`. Pakai LLM open-weight (bukan API eksternal).
-- **M3** PRAG: CKKS lokal, encrypted HNSW di cloud, SSR (HomoDist/HomoIP), OEE, PRAG-I/II.
-  Ref: arXiv 2604.26525; `foursoils/Privacy-Preserving-RAG`; fallback TenSEAL.
-- **M4** DPSparseVoteRAG (voter LLM, Sparse Vector Technique, majority vote (eps, delta)).
-  Ref: arXiv 2412.04697; `tacchan7412/DPRAG`.
-- **M5** Dasbor guru (Streamlit/Gradio).
+## Modul Utama (4 Modul Inti)
+- **M1 (`src/m1_affect/`)** Pengenalan emosi multimodal: Dual-Stream CvT (`microsoft/cvt-13`, wajah 5-frame + Log-Mel/MFCC/Delta-MFCC) + fusi MS-CAM/iAFF -> `affective_state_vector` (256-d). Ref: Wang dkk. 2025 (Appl. Sci. 15(6):3083); `YimianDai/open-aff`. *(Selesai & Terverifikasi)*
+- **M2 (`src/m2_gsw/`)** Memori episodik GSW lokal: Operator (neokortikal: ekstraksi peran semantik) + Reconciler (hipokampal: rekonsiliasi ruang-waktu per siswa) -> ringkasan entitas lokal di `data/local_memory/`. Ref: Rajesh dkk. (arXiv:2511.07587); `roychowdhuryresearch/gsw-memory`.
+- **M3 (`src/m3_rag/`)** Local Affective-Episodic RAG: Pencarian lokal (FAISS / dense embedding + filter entitas/waktu di PC lokal) di atas memori GSW vs. baseline Naive Chunk RAG, dilanjutkan generasi rekomendasi pedagogis berbasis LLM open-weight.
+- **M4 (`src/dashboard/`)** Dasbor keputusan guru lokal (Streamlit) dengan visualisasi Grad-CAM, gerbang atensi MS-CAM, grafik lintasan afektif siswa (GSW), dan tanya-jawab RAG pedagogis.
 
-## Data & komputasi
-- Dataset: RAVDESS speech-only, 1.440 pasang wajah+audio (aktor dewasa = proksi; ditulis sebagai limitasi).
-  Output ekstraksi: `data/processed_dataset/` (`metadata_labels.csv`, `tensors_npy/`, `visual_preview/`).
-- Label: 8 emosi -> `academic_affect_state` -> `valence_group` (lihat `INSTRUKSI_PERSIAPAN_DATASET.md`).
-- Catatan kelas longitudinal = simulasi 24 siswa virtual (Siswa_01..24 <-> aktor 01..24).
-- Lokal: Python 3.11, PyTorch 2.7 CUDA, RTX 4050 6 GB. Training berat & LLM -> Modal.com.
-- Bahasa komunikasi dengan pengguna: Bahasa Indonesia.
+## Data & Komputasi
+- Dataset: RAVDESS speech-only, 1.440 pasang wajah+audio (`data/processed_v2/`, aktor dewasa = proksi; ditulis sebagai limitasi).
+- Label: 8 emosi -> `academic_affect_state` -> `valence_group`.
+- Catatan kelas longitudinal (`src/simulation/`) = simulasi 24 siswa virtual (`Student_01..24` <-> aktor `01..24`) menggunakan prediksi Out-of-Fold (OOF) M1 (`experiments/m1_results/m1_oof_predictions_cvt_mscam_fusion.json`).
+- Penyimpanan data & memori RAG: **100% di komputer lokal** (`data/processed_v2/` dan `data/local_memory/`).
+- Lokal: Python 3.11, PyTorch 2.7 CUDA, RTX 4050 6 GB.
+- Bahasa komunikasi dengan pengguna: **Bahasa Indonesia**.
+- Bahasa kode, output LLM, prompt, label, laporan eksperimen & dasbor: **Inggris**.
 
-## Keputusan pengguna (2026-10-25)
-- Bahasa output LLM, prompt, label, laporan eksperimen & dasbor: **Inggris**.
-- Anggaran Modal: **$30/bulan** -> debug di lokal, Modal hanya untuk run final & LLM.
+## Keputusan Pengguna & Aturan Kerja
 - Tenggat tesis: **7–8 bulan lagi (~Mei–Juni 2027)** -> tidak perlu terburu-buru; prioritaskan ketelitian, validitas ilmiah, dan verifikasi tanpa kesalahan.
-- Evaluasi M1: 6-fold CV per aktor (fold k = aktor 4k+1..4k+4; val = fold (k+1) mod 6) + multi-frame
-  (5 frame/video, 1 frame acak per epoch saat training).
-- Discordant set -> `metadata_masking_test.csv` (emotion-masking robustness test, hanya evaluasi).
-- Dataset v2 disimpan di `data/processed_v2/`; output v1 `data/processed_dataset/` tidak ditimpa.
+- Evaluasi M1: 6-fold CV per aktor + multi-frame (5 frame/video) + `metadata_masking_test.csv` (768 pasang uji emotion-masking). Bobot model terbaik tersimpan lokal di `experiments/m1_results/checkpoints/cvt_mscam_fusion_fold0.pt`.
+- **Aturan Eksekusi Krusial (WAJIB):** Asisten HANYA menulis kode dan menjalankan pengujian ringan (*smoke test* / *unit test* lokal) untuk memastikan kode bebas bug sebelum diserahkan. Asisten **DILARANG** menjalankan sendiri eksekusi yang bersifat krusial atau berat (seperti pelatihan penuh, ekstraksi/inferensi LLM skala penuh, atau penghapusan data skala besar). Serahkan perintah (*command*) yang sudah siap pakai beserta penjelasannya agar pengguna dapat menjalankannya sendiri dan memahami alurnya secara penuh.

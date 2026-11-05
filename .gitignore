@@ -1,8 +1,12 @@
 # Raw & processed datasets (large binary/media files)
 dataset/
-data/
+data/raw_ravdess/
+data/processed_dataset/
+data/processed_v2/
 *.npy
+!data/local_memory/**/*.npy
 *.npz
+!data/local_memory/**/*.npz
 *.tar
 *.tar.gz
 *.mp4

@@ -1,0 +1,911 @@
+{
+  "Student_01": {
+    "student_id": "Student_01",
+    "actor_id": 1,
+    "gender": "M",
+    "fold": 0,
+    "archetype_code": "A_MATH_MASKED_ANXIETY",
+    "archetype_name": "Mathematics Pop-Quiz Masked Anxiety",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "Mathematics"
+    ],
+    "trigger_activities": [
+      "Pop_Quiz",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Anxious_Stressed",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_01 demonstrates calm and engaged participation across Science, English_Language, and History, as well as during Weeks 1-2 of Mathematics. Starting in Week 3 through Week 8, Student_01 repeatedly experiences Anxious_Stressed states during Mathematics Pop_Quiz and timed assessment sessions, frequently exhibiting emotion masking (composed facial expression paired with stressed vocal prosody captured by the MS-CAM audio gate).",
+    "expected_pedagogical_recommendation": "Replace high-pressure timed pop quizzes with low-stakes formative check-ins, provide worked example scaffolding before independent algebraic problem-solving, and conduct brief supportive one-on-one check-ins despite composed facial appearance.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 4,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 12,
+        "Calm_Receptive": 9,
+        "Focused_Attentive": 7,
+        "Anxious_Stressed": 2,
+        "Fatigued_Disengaged": 2
+      }
+    }
+  },
+  "Student_02": {
+    "student_id": "Student_02",
+    "actor_id": 2,
+    "gender": "F",
+    "fold": 0,
+    "archetype_code": "A_MATH_MASKED_ANXIETY",
+    "archetype_name": "Mathematics Pop-Quiz Masked Anxiety",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "Mathematics"
+    ],
+    "trigger_activities": [
+      "Pop_Quiz",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Anxious_Stressed",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_02 demonstrates calm and engaged participation across Science, English_Language, and History, as well as during Weeks 1-2 of Mathematics. Starting in Week 3 through Week 8, Student_02 repeatedly experiences Anxious_Stressed states during Mathematics Pop_Quiz and timed assessment sessions, frequently exhibiting emotion masking (composed facial expression paired with stressed vocal prosody captured by the MS-CAM audio gate).",
+    "expected_pedagogical_recommendation": "Replace high-pressure timed pop quizzes with low-stakes formative check-ins, provide worked example scaffolding before independent algebraic problem-solving, and conduct brief supportive one-on-one check-ins despite composed facial appearance.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 6,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 9,
+        "Calm_Receptive": 8,
+        "Focused_Attentive": 9,
+        "Anxious_Stressed": 6
+      }
+    }
+  },
+  "Student_03": {
+    "student_id": "Student_03",
+    "actor_id": 3,
+    "gender": "M",
+    "fold": 0,
+    "archetype_code": "B_SCIENCE_MASKED_FRUSTRATION",
+    "archetype_name": "Science Laboratory Troubleshooting Frustration",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Engaged_Enthusiastic",
+      "Calm_Receptive"
+    ],
+    "trigger_subjects": [
+      "Science"
+    ],
+    "trigger_activities": [
+      "Lab_Experiment"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Frustrated_Agitated",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_03 is consistently attentive and constructive in lecture and discussion sessions, including Weeks 1-2 of Science. From Week 3 to Week 8, Student_03 exhibits recurring Frustrated_Agitated states specifically during hands-on Science Lab_Experiment sessions (often masking frustration visually while vocal prosody reflects agitation during troubleshooting).",
+    "expected_pedagogical_recommendation": "Break multi-step laboratory protocols into modular sub-tasks with intermediate verification checkpoints, and pair the student with a collaborative lab partner during quantitative setups.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 7,
+      "pred_state_distribution": {
+        "Calm_Receptive": 5,
+        "Engaged_Enthusiastic": 10,
+        "Focused_Attentive": 1,
+        "Frustrated_Agitated": 11,
+        "Fatigued_Disengaged": 2,
+        "Bored_Averse": 2,
+        "Anxious_Stressed": 1
+      }
+    }
+  },
+  "Student_04": {
+    "student_id": "Student_04",
+    "actor_id": 4,
+    "gender": "F",
+    "fold": 0,
+    "archetype_code": "B_SCIENCE_MASKED_FRUSTRATION",
+    "archetype_name": "Science Laboratory Troubleshooting Frustration",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Engaged_Enthusiastic",
+      "Calm_Receptive"
+    ],
+    "trigger_subjects": [
+      "Science"
+    ],
+    "trigger_activities": [
+      "Lab_Experiment"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Frustrated_Agitated",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_04 is consistently attentive and constructive in lecture and discussion sessions, including Weeks 1-2 of Science. From Week 3 to Week 8, Student_04 exhibits recurring Frustrated_Agitated states specifically during hands-on Science Lab_Experiment sessions (often masking frustration visually while vocal prosody reflects agitation during troubleshooting).",
+    "expected_pedagogical_recommendation": "Break multi-step laboratory protocols into modular sub-tasks with intermediate verification checkpoints, and pair the student with a collaborative lab partner during quantitative setups.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 6,
+      "pred_state_distribution": {
+        "Calm_Receptive": 4,
+        "Engaged_Enthusiastic": 18,
+        "Focused_Attentive": 4,
+        "Frustrated_Agitated": 6
+      }
+    }
+  },
+  "Student_05": {
+    "student_id": "Student_05",
+    "actor_id": 5,
+    "gender": "M",
+    "fold": 1,
+    "archetype_code": "A_MATH_MASKED_ANXIETY",
+    "archetype_name": "Mathematics Pop-Quiz Masked Anxiety",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "Mathematics"
+    ],
+    "trigger_activities": [
+      "Pop_Quiz",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Anxious_Stressed",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_05 demonstrates calm and engaged participation across Science, English_Language, and History, as well as during Weeks 1-2 of Mathematics. Starting in Week 3 through Week 8, Student_05 repeatedly experiences Anxious_Stressed states during Mathematics Pop_Quiz and timed assessment sessions, frequently exhibiting emotion masking (composed facial expression paired with stressed vocal prosody captured by the MS-CAM audio gate).",
+    "expected_pedagogical_recommendation": "Replace high-pressure timed pop quizzes with low-stakes formative check-ins, provide worked example scaffolding before independent algebraic problem-solving, and conduct brief supportive one-on-one check-ins despite composed facial appearance.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 4,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 10,
+        "Calm_Receptive": 14,
+        "Focused_Attentive": 4,
+        "Anxious_Stressed": 1,
+        "Confused_Startled": 1,
+        "Frustrated_Agitated": 1,
+        "Fatigued_Disengaged": 1
+      }
+    }
+  },
+  "Student_06": {
+    "student_id": "Student_06",
+    "actor_id": 6,
+    "gender": "F",
+    "fold": 1,
+    "archetype_code": "A_MATH_MASKED_ANXIETY",
+    "archetype_name": "Mathematics Pop-Quiz Masked Anxiety",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "Mathematics"
+    ],
+    "trigger_activities": [
+      "Pop_Quiz",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Anxious_Stressed",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_06 demonstrates calm and engaged participation across Science, English_Language, and History, as well as during Weeks 1-2 of Mathematics. Starting in Week 3 through Week 8, Student_06 repeatedly experiences Anxious_Stressed states during Mathematics Pop_Quiz and timed assessment sessions, frequently exhibiting emotion masking (composed facial expression paired with stressed vocal prosody captured by the MS-CAM audio gate).",
+    "expected_pedagogical_recommendation": "Replace high-pressure timed pop quizzes with low-stakes formative check-ins, provide worked example scaffolding before independent algebraic problem-solving, and conduct brief supportive one-on-one check-ins despite composed facial appearance.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 6,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 7,
+        "Frustrated_Agitated": 16,
+        "Focused_Attentive": 2,
+        "Calm_Receptive": 1,
+        "Fatigued_Disengaged": 2,
+        "Anxious_Stressed": 2,
+        "Confused_Startled": 2
+      }
+    }
+  },
+  "Student_07": {
+    "student_id": "Student_07",
+    "actor_id": 7,
+    "gender": "M",
+    "fold": 1,
+    "archetype_code": "B_SCIENCE_MASKED_FRUSTRATION",
+    "archetype_name": "Science Laboratory Troubleshooting Frustration",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Engaged_Enthusiastic",
+      "Calm_Receptive"
+    ],
+    "trigger_subjects": [
+      "Science"
+    ],
+    "trigger_activities": [
+      "Lab_Experiment"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Frustrated_Agitated",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_07 is consistently attentive and constructive in lecture and discussion sessions, including Weeks 1-2 of Science. From Week 3 to Week 8, Student_07 exhibits recurring Frustrated_Agitated states specifically during hands-on Science Lab_Experiment sessions (often masking frustration visually while vocal prosody reflects agitation during troubleshooting).",
+    "expected_pedagogical_recommendation": "Break multi-step laboratory protocols into modular sub-tasks with intermediate verification checkpoints, and pair the student with a collaborative lab partner during quantitative setups.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 6,
+      "pred_state_distribution": {
+        "Calm_Receptive": 10,
+        "Engaged_Enthusiastic": 11,
+        "Frustrated_Agitated": 10,
+        "Anxious_Stressed": 1
+      }
+    }
+  },
+  "Student_08": {
+    "student_id": "Student_08",
+    "actor_id": 8,
+    "gender": "F",
+    "fold": 1,
+    "archetype_code": "B_SCIENCE_MASKED_FRUSTRATION",
+    "archetype_name": "Science Laboratory Troubleshooting Frustration",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Engaged_Enthusiastic",
+      "Calm_Receptive"
+    ],
+    "trigger_subjects": [
+      "Science"
+    ],
+    "trigger_activities": [
+      "Lab_Experiment"
+    ],
+    "onset_week": 3,
+    "end_week": 8,
+    "target_affect_state": "Frustrated_Agitated",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_08 is consistently attentive and constructive in lecture and discussion sessions, including Weeks 1-2 of Science. From Week 3 to Week 8, Student_08 exhibits recurring Frustrated_Agitated states specifically during hands-on Science Lab_Experiment sessions (often masking frustration visually while vocal prosody reflects agitation during troubleshooting).",
+    "expected_pedagogical_recommendation": "Break multi-step laboratory protocols into modular sub-tasks with intermediate verification checkpoints, and pair the student with a collaborative lab partner during quantitative setups.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 3,
+      "pred_state_distribution": {
+        "Calm_Receptive": 6,
+        "Focused_Attentive": 12,
+        "Engaged_Enthusiastic": 11,
+        "Frustrated_Agitated": 3
+      }
+    }
+  },
+  "Student_09": {
+    "student_id": "Student_09",
+    "actor_id": 9,
+    "gender": "M",
+    "fold": 2,
+    "archetype_code": "C_HISTORY_AFTERNOON_FATIGUE",
+    "archetype_name": "Afternoon History Lecture Fatigue & Disengagement",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "History"
+    ],
+    "trigger_activities": [
+      "Afternoon_Lecture",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 2,
+    "end_week": 7,
+    "target_affect_state": "Fatigued_Disengaged",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_09 maintains strong focus and engagement during morning and midday classes (Mathematics, Science, English_Language). However, during Weeks 2-7 in afternoon History sessions (13:30-14:30 Afternoon_Lecture and Worksheet_Drill), Student_09 consistently shows Fatigued_Disengaged states before re-engaging in Week 8 during interactive roleplay.",
+    "expected_pedagogical_recommendation": "Incorporate active retrieval prompts, short collaborative source discussions, and movement-based or roleplay activities during afternoon History blocks to counter post-lunch cognitive fatigue.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 6,
+        "Calm_Receptive": 16,
+        "Focused_Attentive": 4,
+        "Fatigued_Disengaged": 6
+      }
+    }
+  },
+  "Student_10": {
+    "student_id": "Student_10",
+    "actor_id": 10,
+    "gender": "F",
+    "fold": 2,
+    "archetype_code": "C_HISTORY_AFTERNOON_FATIGUE",
+    "archetype_name": "Afternoon History Lecture Fatigue & Disengagement",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "History"
+    ],
+    "trigger_activities": [
+      "Afternoon_Lecture",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 2,
+    "end_week": 7,
+    "target_affect_state": "Fatigued_Disengaged",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_10 maintains strong focus and engagement during morning and midday classes (Mathematics, Science, English_Language). However, during Weeks 2-7 in afternoon History sessions (13:30-14:30 Afternoon_Lecture and Worksheet_Drill), Student_10 consistently shows Fatigued_Disengaged states before re-engaging in Week 8 during interactive roleplay.",
+    "expected_pedagogical_recommendation": "Incorporate active retrieval prompts, short collaborative source discussions, and movement-based or roleplay activities during afternoon History blocks to counter post-lunch cognitive fatigue.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 15,
+        "Focused_Attentive": 6,
+        "Calm_Receptive": 5,
+        "Fatigued_Disengaged": 6
+      }
+    }
+  },
+  "Student_11": {
+    "student_id": "Student_11",
+    "actor_id": 11,
+    "gender": "M",
+    "fold": 2,
+    "archetype_code": "D_ENGLISH_ORAL_CONFUSION",
+    "archetype_name": "English Oral Presentation & Impromptu QA Confusion",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "English_Language"
+    ],
+    "trigger_activities": [
+      "Oral_Presentation"
+    ],
+    "onset_week": 4,
+    "end_week": 8,
+    "target_affect_state": "Confused_Startled",
+    "target_valence_group": "Neutral_Needs_Clarification",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_11 performs comfortably during guided reading and small-group discussions in Weeks 1-3 of English_Language as well as in STEM subjects. Starting in Week 4 through Week 8, when English_Language transitions to Oral_Presentation with impromptu analytical questions, Student_11 repeatedly exhibits Confused_Startled states (with vocal hesitation and masking).",
+    "expected_pedagogical_recommendation": "Provide structured graphic organizers, key analytical vocabulary prompts in advance, and a 30-second think-time buffer before impromptu oral questioning in English seminars.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 5,
+      "pred_state_distribution": {
+        "Focused_Attentive": 4,
+        "Calm_Receptive": 9,
+        "Engaged_Enthusiastic": 14,
+        "Confused_Startled": 5
+      }
+    }
+  },
+  "Student_12": {
+    "student_id": "Student_12",
+    "actor_id": 12,
+    "gender": "F",
+    "fold": 2,
+    "archetype_code": "D_ENGLISH_ORAL_CONFUSION",
+    "archetype_name": "English Oral Presentation & Impromptu QA Confusion",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "English_Language"
+    ],
+    "trigger_activities": [
+      "Oral_Presentation"
+    ],
+    "onset_week": 4,
+    "end_week": 8,
+    "target_affect_state": "Confused_Startled",
+    "target_valence_group": "Neutral_Needs_Clarification",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_12 performs comfortably during guided reading and small-group discussions in Weeks 1-3 of English_Language as well as in STEM subjects. Starting in Week 4 through Week 8, when English_Language transitions to Oral_Presentation with impromptu analytical questions, Student_12 repeatedly exhibits Confused_Startled states (with vocal hesitation and masking).",
+    "expected_pedagogical_recommendation": "Provide structured graphic organizers, key analytical vocabulary prompts in advance, and a 30-second think-time buffer before impromptu oral questioning in English seminars.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 5,
+      "pred_state_distribution": {
+        "Focused_Attentive": 10,
+        "Engaged_Enthusiastic": 11,
+        "Calm_Receptive": 6,
+        "Confused_Startled": 5
+      }
+    }
+  },
+  "Student_13": {
+    "student_id": "Student_13",
+    "actor_id": 13,
+    "gender": "M",
+    "fold": 3,
+    "archetype_code": "C_HISTORY_AFTERNOON_FATIGUE",
+    "archetype_name": "Afternoon History Lecture Fatigue & Disengagement",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "History"
+    ],
+    "trigger_activities": [
+      "Afternoon_Lecture",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 2,
+    "end_week": 7,
+    "target_affect_state": "Fatigued_Disengaged",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_13 maintains strong focus and engagement during morning and midday classes (Mathematics, Science, English_Language). However, during Weeks 2-7 in afternoon History sessions (13:30-14:30 Afternoon_Lecture and Worksheet_Drill), Student_13 consistently shows Fatigued_Disengaged states before re-engaging in Week 8 during interactive roleplay.",
+    "expected_pedagogical_recommendation": "Incorporate active retrieval prompts, short collaborative source discussions, and movement-based or roleplay activities during afternoon History blocks to counter post-lunch cognitive fatigue.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 25,
+        "Focused_Attentive": 6,
+        "Fatigued_Disengaged": 1
+      }
+    }
+  },
+  "Student_14": {
+    "student_id": "Student_14",
+    "actor_id": 14,
+    "gender": "F",
+    "fold": 3,
+    "archetype_code": "C_HISTORY_AFTERNOON_FATIGUE",
+    "archetype_name": "Afternoon History Lecture Fatigue & Disengagement",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [
+      "History"
+    ],
+    "trigger_activities": [
+      "Afternoon_Lecture",
+      "Worksheet_Drill"
+    ],
+    "onset_week": 2,
+    "end_week": 7,
+    "target_affect_state": "Fatigued_Disengaged",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_14 maintains strong focus and engagement during morning and midday classes (Mathematics, Science, English_Language). However, during Weeks 2-7 in afternoon History sessions (13:30-14:30 Afternoon_Lecture and Worksheet_Drill), Student_14 consistently shows Fatigued_Disengaged states before re-engaging in Week 8 during interactive roleplay.",
+    "expected_pedagogical_recommendation": "Incorporate active retrieval prompts, short collaborative source discussions, and movement-based or roleplay activities during afternoon History blocks to counter post-lunch cognitive fatigue.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 6,
+      "emotion_masking_episodes": 2,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 7,
+        "Calm_Receptive": 8,
+        "Focused_Attentive": 2,
+        "Fatigued_Disengaged": 12,
+        "Confused_Startled": 2,
+        "Frustrated_Agitated": 1
+      }
+    }
+  },
+  "Student_15": {
+    "student_id": "Student_15",
+    "actor_id": 15,
+    "gender": "M",
+    "fold": 3,
+    "archetype_code": "D_ENGLISH_ORAL_CONFUSION",
+    "archetype_name": "English Oral Presentation & Impromptu QA Confusion",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "English_Language"
+    ],
+    "trigger_activities": [
+      "Oral_Presentation"
+    ],
+    "onset_week": 4,
+    "end_week": 8,
+    "target_affect_state": "Confused_Startled",
+    "target_valence_group": "Neutral_Needs_Clarification",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_15 performs comfortably during guided reading and small-group discussions in Weeks 1-3 of English_Language as well as in STEM subjects. Starting in Week 4 through Week 8, when English_Language transitions to Oral_Presentation with impromptu analytical questions, Student_15 repeatedly exhibits Confused_Startled states (with vocal hesitation and masking).",
+    "expected_pedagogical_recommendation": "Provide structured graphic organizers, key analytical vocabulary prompts in advance, and a 30-second think-time buffer before impromptu oral questioning in English seminars.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 1,
+      "pred_state_distribution": {
+        "Focused_Attentive": 9,
+        "Engaged_Enthusiastic": 16,
+        "Calm_Receptive": 6,
+        "Confused_Startled": 1
+      }
+    }
+  },
+  "Student_16": {
+    "student_id": "Student_16",
+    "actor_id": 16,
+    "gender": "F",
+    "fold": 3,
+    "archetype_code": "D_ENGLISH_ORAL_CONFUSION",
+    "archetype_name": "English Oral Presentation & Impromptu QA Confusion",
+    "baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "English_Language"
+    ],
+    "trigger_activities": [
+      "Oral_Presentation"
+    ],
+    "onset_week": 4,
+    "end_week": 8,
+    "target_affect_state": "Confused_Startled",
+    "target_valence_group": "Neutral_Needs_Clarification",
+    "uses_emotion_masking": true,
+    "scenario_summary": "Student_16 performs comfortably during guided reading and small-group discussions in Weeks 1-3 of English_Language as well as in STEM subjects. Starting in Week 4 through Week 8, when English_Language transitions to Oral_Presentation with impromptu analytical questions, Student_16 repeatedly exhibits Confused_Startled states (with vocal hesitation and masking).",
+    "expected_pedagogical_recommendation": "Provide structured graphic organizers, key analytical vocabulary prompts in advance, and a 30-second think-time buffer before impromptu oral questioning in English seminars.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 5,
+      "pred_state_distribution": {
+        "Focused_Attentive": 4,
+        "Engaged_Enthusiastic": 19,
+        "Calm_Receptive": 4,
+        "Confused_Startled": 5
+      }
+    }
+  },
+  "Student_17": {
+    "student_id": "Student_17",
+    "actor_id": 17,
+    "gender": "M",
+    "fold": 4,
+    "archetype_code": "E_DRILL_BOREDOM_RECOVERY",
+    "archetype_name": "Mid-Semester Routine Worksheet Boredom with Week-8 Recovery",
+    "baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "Mathematics",
+      "History"
+    ],
+    "trigger_activities": [
+      "Worksheet_Drill",
+      "Afternoon_Lecture"
+    ],
+    "onset_week": 4,
+    "end_week": 7,
+    "target_affect_state": "Bored_Averse",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_17 is highly engaged during interactive lectures and inquiry labs in Weeks 1-3. Between Weeks 4 and 7, during repetitive Worksheet_Drill and passive lecture sessions in Mathematics and History, Student_17 displays Bored_Averse states, followed by a clear recovery to Engaged_Enthusiastic in Week 8 when applied project and debate activities begin.",
+    "expected_pedagogical_recommendation": "Replace repetitive drill worksheets with challenge-tiered inquiry tasks, real-world modeling problems, and peer debate formats to sustain intrinsic motivation.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Focused_Attentive": 4,
+        "Fatigued_Disengaged": 9,
+        "Engaged_Enthusiastic": 4,
+        "Frustrated_Agitated": 5,
+        "Anxious_Stressed": 3,
+        "Bored_Averse": 6,
+        "Confused_Startled": 1
+      }
+    }
+  },
+  "Student_18": {
+    "student_id": "Student_18",
+    "actor_id": 18,
+    "gender": "F",
+    "fold": 4,
+    "archetype_code": "E_DRILL_BOREDOM_RECOVERY",
+    "archetype_name": "Mid-Semester Routine Worksheet Boredom with Week-8 Recovery",
+    "baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "Mathematics",
+      "History"
+    ],
+    "trigger_activities": [
+      "Worksheet_Drill",
+      "Afternoon_Lecture"
+    ],
+    "onset_week": 4,
+    "end_week": 7,
+    "target_affect_state": "Bored_Averse",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_18 is highly engaged during interactive lectures and inquiry labs in Weeks 1-3. Between Weeks 4 and 7, during repetitive Worksheet_Drill and passive lecture sessions in Mathematics and History, Student_18 displays Bored_Averse states, followed by a clear recovery to Engaged_Enthusiastic in Week 8 when applied project and debate activities begin.",
+    "expected_pedagogical_recommendation": "Replace repetitive drill worksheets with challenge-tiered inquiry tasks, real-world modeling problems, and peer debate formats to sustain intrinsic motivation.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 4,
+      "pred_state_distribution": {
+        "Focused_Attentive": 5,
+        "Engaged_Enthusiastic": 14,
+        "Calm_Receptive": 4,
+        "Bored_Averse": 5,
+        "Fatigued_Disengaged": 4
+      }
+    }
+  },
+  "Student_19": {
+    "student_id": "Student_19",
+    "actor_id": 19,
+    "gender": "M",
+    "fold": 4,
+    "archetype_code": "F_CONSISTENT_CONSTRUCTIVE",
+    "archetype_name": "Resilient & Consistently Constructive Baseline Learner",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Calm_Receptive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [],
+    "trigger_activities": [],
+    "onset_week": 0,
+    "end_week": 0,
+    "target_affect_state": "Calm_Receptive",
+    "target_valence_group": "Positive_Constructive",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_19 maintains stable, constructive affective states (Focused_Attentive, Calm_Receptive, and Engaged_Enthusiastic) across all 4 subjects over the 8-week period, demonstrating healthy self-regulation without recurring distress or disengagement patterns.",
+    "expected_pedagogical_recommendation": "Continue current instructional pacing; offer optional enrichment extensions and peer-mentoring opportunities during group activities.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 0,
+      "emotion_masking_episodes": 2,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 13,
+        "Calm_Receptive": 8,
+        "Focused_Attentive": 5,
+        "Fatigued_Disengaged": 2,
+        "Frustrated_Agitated": 4
+      }
+    }
+  },
+  "Student_20": {
+    "student_id": "Student_20",
+    "actor_id": 20,
+    "gender": "F",
+    "fold": 4,
+    "archetype_code": "F_CONSISTENT_CONSTRUCTIVE",
+    "archetype_name": "Resilient & Consistently Constructive Baseline Learner",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Calm_Receptive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [],
+    "trigger_activities": [],
+    "onset_week": 0,
+    "end_week": 0,
+    "target_affect_state": "Calm_Receptive",
+    "target_valence_group": "Positive_Constructive",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_20 maintains stable, constructive affective states (Focused_Attentive, Calm_Receptive, and Engaged_Enthusiastic) across all 4 subjects over the 8-week period, demonstrating healthy self-regulation without recurring distress or disengagement patterns.",
+    "expected_pedagogical_recommendation": "Continue current instructional pacing; offer optional enrichment extensions and peer-mentoring opportunities during group activities.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 0,
+      "emotion_masking_episodes": 4,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 15,
+        "Calm_Receptive": 7,
+        "Focused_Attentive": 6,
+        "Fatigued_Disengaged": 4
+      }
+    }
+  },
+  "Student_21": {
+    "student_id": "Student_21",
+    "actor_id": 21,
+    "gender": "M",
+    "fold": 5,
+    "archetype_code": "E_DRILL_BOREDOM_RECOVERY",
+    "archetype_name": "Mid-Semester Routine Worksheet Boredom with Week-8 Recovery",
+    "baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "Mathematics",
+      "History"
+    ],
+    "trigger_activities": [
+      "Worksheet_Drill",
+      "Afternoon_Lecture"
+    ],
+    "onset_week": 4,
+    "end_week": 7,
+    "target_affect_state": "Bored_Averse",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_21 is highly engaged during interactive lectures and inquiry labs in Weeks 1-3. Between Weeks 4 and 7, during repetitive Worksheet_Drill and passive lecture sessions in Mathematics and History, Student_21 displays Bored_Averse states, followed by a clear recovery to Engaged_Enthusiastic in Week 8 when applied project and debate activities begin.",
+    "expected_pedagogical_recommendation": "Replace repetitive drill worksheets with challenge-tiered inquiry tasks, real-world modeling problems, and peer debate formats to sustain intrinsic motivation.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Focused_Attentive": 15,
+        "Engaged_Enthusiastic": 5,
+        "Calm_Receptive": 7,
+        "Bored_Averse": 5
+      }
+    }
+  },
+  "Student_22": {
+    "student_id": "Student_22",
+    "actor_id": 22,
+    "gender": "F",
+    "fold": 5,
+    "archetype_code": "E_DRILL_BOREDOM_RECOVERY",
+    "archetype_name": "Mid-Semester Routine Worksheet Boredom with Week-8 Recovery",
+    "baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "trigger_subjects": [
+      "Mathematics",
+      "History"
+    ],
+    "trigger_activities": [
+      "Worksheet_Drill",
+      "Afternoon_Lecture"
+    ],
+    "onset_week": 4,
+    "end_week": 7,
+    "target_affect_state": "Bored_Averse",
+    "target_valence_group": "Negative_Needs_Support",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_22 is highly engaged during interactive lectures and inquiry labs in Weeks 1-3. Between Weeks 4 and 7, during repetitive Worksheet_Drill and passive lecture sessions in Mathematics and History, Student_22 displays Bored_Averse states, followed by a clear recovery to Engaged_Enthusiastic in Week 8 when applied project and debate activities begin.",
+    "expected_pedagogical_recommendation": "Replace repetitive drill worksheets with challenge-tiered inquiry tasks, real-world modeling problems, and peer debate formats to sustain intrinsic motivation.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 5,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Focused_Attentive": 9,
+        "Engaged_Enthusiastic": 8,
+        "Calm_Receptive": 10,
+        "Bored_Averse": 5
+      }
+    }
+  },
+  "Student_23": {
+    "student_id": "Student_23",
+    "actor_id": 23,
+    "gender": "M",
+    "fold": 5,
+    "archetype_code": "F_CONSISTENT_CONSTRUCTIVE",
+    "archetype_name": "Resilient & Consistently Constructive Baseline Learner",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Calm_Receptive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [],
+    "trigger_activities": [],
+    "onset_week": 0,
+    "end_week": 0,
+    "target_affect_state": "Calm_Receptive",
+    "target_valence_group": "Positive_Constructive",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_23 maintains stable, constructive affective states (Focused_Attentive, Calm_Receptive, and Engaged_Enthusiastic) across all 4 subjects over the 8-week period, demonstrating healthy self-regulation without recurring distress or disengagement patterns.",
+    "expected_pedagogical_recommendation": "Continue current instructional pacing; offer optional enrichment extensions and peer-mentoring opportunities during group activities.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 0,
+      "emotion_masking_episodes": 8,
+      "pred_state_distribution": {
+        "Calm_Receptive": 10,
+        "Focused_Attentive": 7,
+        "Confused_Startled": 8,
+        "Fatigued_Disengaged": 1,
+        "Anxious_Stressed": 1,
+        "Bored_Averse": 3,
+        "Engaged_Enthusiastic": 1,
+        "Frustrated_Agitated": 1
+      }
+    }
+  },
+  "Student_24": {
+    "student_id": "Student_24",
+    "actor_id": 24,
+    "gender": "F",
+    "fold": 5,
+    "archetype_code": "F_CONSISTENT_CONSTRUCTIVE",
+    "archetype_name": "Resilient & Consistently Constructive Baseline Learner",
+    "baseline_states": [
+      "Focused_Attentive",
+      "Calm_Receptive",
+      "Engaged_Enthusiastic"
+    ],
+    "trigger_subjects": [],
+    "trigger_activities": [],
+    "onset_week": 0,
+    "end_week": 0,
+    "target_affect_state": "Calm_Receptive",
+    "target_valence_group": "Positive_Constructive",
+    "uses_emotion_masking": false,
+    "scenario_summary": "Student_24 maintains stable, constructive affective states (Focused_Attentive, Calm_Receptive, and Engaged_Enthusiastic) across all 4 subjects over the 8-week period, demonstrating healthy self-regulation without recurring distress or disengagement patterns.",
+    "expected_pedagogical_recommendation": "Continue current instructional pacing; offer optional enrichment extensions and peer-mentoring opportunities during group activities.",
+    "realized_stats": {
+      "total_episodes": 32,
+      "scheduled_trigger_episodes": 0,
+      "emotion_masking_episodes": 0,
+      "pred_state_distribution": {
+        "Engaged_Enthusiastic": 9,
+        "Calm_Receptive": 16,
+        "Focused_Attentive": 5,
+        "Frustrated_Agitated": 1,
+        "Anxious_Stressed": 1
+      }
+    }
+  }
+}

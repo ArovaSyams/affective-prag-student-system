@@ -1,0 +1,46 @@
+{
+  "phase": "Phase 3 - Longitudinal Classroom Simulation & QA Benchmark",
+  "total_students": 24,
+  "total_weeks": 8,
+  "subjects_per_week": 4,
+  "episodes_per_student": 32,
+  "total_episodes": 768,
+  "vector_matrix_shape": [
+    768,
+    256
+  ],
+  "unique_clips_per_student_guaranteed": true,
+  "total_emotion_masking_episodes": 78,
+  "episode_role_counts": {
+    "Baseline_Constructive": 567,
+    "Scenario_Recurring_Trigger": 112,
+    "Transient_Daily_Fluctuation": 89
+  },
+  "predicted_academic_state_counts": {
+    "Engaged_Enthusiastic": 270,
+    "Calm_Receptive": 173,
+    "Focused_Attentive": 140,
+    "Anxious_Stressed": 18,
+    "Fatigued_Disengaged": 52,
+    "Frustrated_Agitated": 59,
+    "Bored_Averse": 26,
+    "Confused_Startled": 30
+  },
+  "total_qa_benchmark_questions": 120,
+  "qa_query_type_counts": {
+    "Longitudinal_Student_Trajectory": 24,
+    "Emotion_Masking_Detection": 24,
+    "Cross_Subject_Comparison": 24,
+    "Temporal_Onset_Analysis": 24,
+    "Pedagogical_Support_Recommendation": 24
+  },
+  "output_files": {
+    "episodes_jsonl": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\1_raw_episodes\\daily_classroom_episodes.jsonl",
+    "episodes_summary_csv": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\1_raw_episodes\\daily_classroom_episodes_summary.csv",
+    "vectors_npy": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\1_raw_episodes\\m1_episode_vectors_256d.npy",
+    "scenarios_json": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\1_raw_episodes\\student_scenarios_ground_truth.json",
+    "qa_benchmark_jsonl": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\1_raw_episodes\\qa_benchmark.jsonl",
+    "affect_distribution_plot": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase3_simulation\\phase3_affect_distribution.png",
+    "trajectories_heatmap_plot": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase3_simulation\\phase3_student_trajectories_heatmap.png"
+  }
+}
