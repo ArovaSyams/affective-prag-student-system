@@ -1,0 +1,4178 @@
+{
+  "Student_01": {
+    "student_id": "Student_01",
+    "actor_id": 1,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.875,
+    "total_emotion_masking_episodes": 4,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Calm_Receptive",
+      "English_Language": "Focused_Attentive",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": true,
+        "episode_id": "EP_S01_W03_D1_MATH"
+      },
+      {
+        "week": 7,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S01_W07_D1_MATH"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_01_MATH",
+        "subject": "Mathematics",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Anxious_Stressed",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Pop_Quiz",
+          "Worksheet_Drill"
+        ],
+        "onset_week": 3,
+        "last_active_week": 6,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 4,
+        "emotion_masking_episodes_count": 4,
+        "mean_confidence": 0.6321,
+        "mean_mscam_audio_gate": 0.799,
+        "pattern_salience_score": 0.65,
+        "evidence_episode_ids": [
+          "EP_S01_W03_D1_MATH",
+          "EP_S01_W04_D1_MATH",
+          "EP_S01_W05_D1_MATH",
+          "EP_S01_W06_D1_MATH"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Recurring Anxious_Stressed (Negative_Needs_Support) from onset Week 3 to Week 6 during Pop_Quiz, Worksheet_Drill, emotion_masking=4x (mean audio_gate=0.80); recovered to constructive engagement in Week 8. Evidence: EP_S01_W03_D1_MATH, EP_S01_W04_D1_MATH, EP_S01_W05_D1_MATH, EP_S01_W06_D1_MATH.",
+      "Science": "Science (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_01 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Engaged_Enthusiastic. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Calm_Receptive, English_Language=Focused_Attentive, History=Engaged_Enthusiastic. Overall Constructive Ratio: 87.5% (Total Masking Episodes: 4). Consolidated Longitudinal Pattern: in Mathematics (Pop_Quiz, Worksheet_Drill), shifted to recurring Anxious_Stressed (Negative_Needs_Support) starting at onset Week 3 through Week 6 with 4 emotion-masking sessions (audio_gate=0.80), followed by Week 8 recovery to constructive participation [Evidence: EP_S01_W03_D1_MATH, EP_S01_W04_D1_MATH, EP_S01_W05_D1_MATH, EP_S01_W06_D1_MATH]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Mathematics_Anxious_Stressed",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3846.0,
+      "raw_top8_chunks_tokens": 961.5,
+      "gsw_entity_summary_tokens": 129.0,
+      "gsw_all_4_subject_cards_tokens": 120.0,
+      "reduction_vs_full_history_pct": 96.65,
+      "reduction_vs_top8_raw_rag_pct": 86.58
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9511
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2894,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9585
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3376,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9645
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3846,
+        "gsw_workspace_tokens": 129,
+        "compression_ratio": 0.9665
+      }
+    ]
+  },
+  "Student_02": {
+    "student_id": "Student_02",
+    "actor_id": 2,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8125,
+    "total_emotion_masking_episodes": 6,
+    "predominant_state_by_subject": {
+      "Mathematics": "Anxious_Stressed",
+      "Science": "Calm_Receptive",
+      "English_Language": "Focused_Attentive",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": true,
+        "episode_id": "EP_S02_W03_D1_MATH"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_02_MATH",
+        "subject": "Mathematics",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Anxious_Stressed",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Pop_Quiz",
+          "Worksheet_Drill"
+        ],
+        "onset_week": 3,
+        "last_active_week": 8,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 6,
+        "mean_confidence": 0.8399,
+        "mean_mscam_audio_gate": 0.9571,
+        "pattern_salience_score": 0.8625,
+        "evidence_episode_ids": [
+          "EP_S02_W03_D1_MATH",
+          "EP_S02_W04_D1_MATH",
+          "EP_S02_W05_D1_MATH",
+          "EP_S02_W06_D1_MATH",
+          "EP_S02_W07_D1_MATH",
+          "EP_S02_W08_D1_MATH"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Anxious_Stressed): Recurring Anxious_Stressed (Negative_Needs_Support) from onset Week 3 to Week 8 during Pop_Quiz, Worksheet_Drill, emotion_masking=6x (mean audio_gate=0.96). Evidence: EP_S02_W03_D1_MATH, EP_S02_W04_D1_MATH, EP_S02_W05_D1_MATH, EP_S02_W06_D1_MATH.",
+      "Science": "Science (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_02 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Anxious_Stressed, Science=Calm_Receptive, English_Language=Focused_Attentive, History=Engaged_Enthusiastic. Overall Constructive Ratio: 81.2% (Total Masking Episodes: 6). Consolidated Longitudinal Pattern: in Mathematics (Pop_Quiz, Worksheet_Drill), shifted to recurring Anxious_Stressed (Negative_Needs_Support) starting at onset Week 3 through Week 8 with 6 emotion-masking sessions (audio_gate=0.96) [Evidence: EP_S02_W03_D1_MATH, EP_S02_W04_D1_MATH, EP_S02_W05_D1_MATH, EP_S02_W06_D1_MATH]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Mathematics_Anxious_Stressed",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3866.0,
+      "raw_top8_chunks_tokens": 966.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 112.0,
+      "reduction_vs_full_history_pct": 96.9,
+      "reduction_vs_top8_raw_rag_pct": 87.58
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9511
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2894,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9585
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3386,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9646
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3866,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.969
+      }
+    ]
+  },
+  "Student_03": {
+    "student_id": "Student_03",
+    "actor_id": 3,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.5,
+    "total_emotion_masking_episodes": 7,
+    "predominant_state_by_subject": {
+      "Mathematics": "Calm_Receptive",
+      "Science": "Frustrated_Agitated",
+      "English_Language": "Calm_Receptive",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 2,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W02_D4_HIST"
+      },
+      {
+        "week": 3,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": true,
+        "episode_id": "EP_S03_W03_D2_SCI"
+      },
+      {
+        "week": 3,
+        "subject": "English_Language",
+        "activity_type": "Guided_Practice",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W03_D3_ENG"
+      },
+      {
+        "week": 3,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W03_D4_HIST"
+      },
+      {
+        "week": 4,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W04_D1_MATH"
+      },
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W04_D3_ENG"
+      },
+      {
+        "week": 4,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W04_D4_HIST"
+      },
+      {
+        "week": 5,
+        "subject": "Mathematics",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W05_D1_MATH"
+      },
+      {
+        "week": 5,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S03_W05_D3_ENG"
+      },
+      {
+        "week": 5,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W05_D4_HIST"
+      },
+      {
+        "week": 6,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W06_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W06_D3_ENG"
+      },
+      {
+        "week": 6,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W06_D4_HIST"
+      },
+      {
+        "week": 7,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W07_D1_MATH"
+      },
+      {
+        "week": 7,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W07_D3_ENG"
+      },
+      {
+        "week": 7,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W07_D4_HIST"
+      },
+      {
+        "week": 8,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W08_D1_MATH"
+      },
+      {
+        "week": 8,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Anxious_Stressed",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W08_D3_ENG"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S03_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_03_SCIE",
+        "subject": "Science",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Frustrated_Agitated",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Lab_Experiment"
+        ],
+        "onset_week": 3,
+        "last_active_week": 8,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 6,
+        "mean_confidence": 0.899,
+        "mean_mscam_audio_gate": 0.4417,
+        "pattern_salience_score": 0.8625,
+        "evidence_episode_ids": [
+          "EP_S03_W03_D2_SCI",
+          "EP_S03_W04_D2_SCI",
+          "EP_S03_W05_D2_SCI",
+          "EP_S03_W06_D2_SCI",
+          "EP_S03_W07_D2_SCI",
+          "EP_S03_W08_D2_SCI"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S03_W02_D4_HIST",
+      "EP_S03_W03_D3_ENG",
+      "EP_S03_W04_D1_MATH",
+      "EP_S03_W04_D4_HIST",
+      "EP_S03_W05_D3_ENG",
+      "EP_S03_W06_D1_MATH",
+      "EP_S03_W06_D4_HIST",
+      "EP_S03_W07_D3_ENG",
+      "EP_S03_W08_D1_MATH",
+      "EP_S03_W08_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Calm_Receptive): Predominantly constructive with 3 isolated transient fluctuation(s) (EP_S03_W04_D1_MATH, EP_S03_W06_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Frustrated_Agitated): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 3 to Week 8 during Lab_Experiment, emotion_masking=6x (mean audio_gate=0.44). Evidence: EP_S03_W03_D2_SCI, EP_S03_W04_D2_SCI, EP_S03_W05_D2_SCI, EP_S03_W06_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Predominantly constructive with 3 isolated transient fluctuation(s) (EP_S03_W03_D3_ENG, EP_S03_W05_D3_ENG) filtered as non-recurring.",
+      "History": "History (Predominant: Engaged_Enthusiastic): Predominantly constructive with 4 isolated transient fluctuation(s) (EP_S03_W02_D4_HIST, EP_S03_W04_D4_HIST) filtered as non-recurring."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_03 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Calm_Receptive, Science=Frustrated_Agitated, English_Language=Calm_Receptive, History=Engaged_Enthusiastic. Overall Constructive Ratio: 50.0% (Total Masking Episodes: 7). Consolidated Longitudinal Pattern: in Science (Lab_Experiment), shifted to recurring Frustrated_Agitated (Negative_Needs_Support) starting at onset Week 3 through Week 8 with 6 emotion-masking sessions (audio_gate=0.44) [Evidence: EP_S03_W03_D2_SCI, EP_S03_W04_D2_SCI, EP_S03_W05_D2_SCI, EP_S03_W06_D2_SCI]. Non-recurring fluctuations filtered: 10.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Science_Frustrated_Agitated",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3876.0,
+      "raw_top8_chunks_tokens": 969.0,
+      "gsw_entity_summary_tokens": 118.0,
+      "gsw_all_4_subject_cards_tokens": 128.0,
+      "reduction_vs_full_history_pct": 96.96,
+      "reduction_vs_top8_raw_rag_pct": 87.82
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2422,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9521
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2904,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9594
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3396,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9653
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3876,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9696
+      }
+    ]
+  },
+  "Student_04": {
+    "student_id": "Student_04",
+    "actor_id": 4,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8125,
+    "total_emotion_masking_episodes": 6,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Frustrated_Agitated",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": true,
+        "episode_id": "EP_S04_W03_D2_SCI"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_04_SCIE",
+        "subject": "Science",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Frustrated_Agitated",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Lab_Experiment"
+        ],
+        "onset_week": 3,
+        "last_active_week": 8,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 6,
+        "mean_confidence": 0.8144,
+        "mean_mscam_audio_gate": 0.472,
+        "pattern_salience_score": 0.8625,
+        "evidence_episode_ids": [
+          "EP_S04_W03_D2_SCI",
+          "EP_S04_W04_D2_SCI",
+          "EP_S04_W05_D2_SCI",
+          "EP_S04_W06_D2_SCI",
+          "EP_S04_W07_D2_SCI",
+          "EP_S04_W08_D2_SCI"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Frustrated_Agitated): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 3 to Week 8 during Lab_Experiment, emotion_masking=6x (mean audio_gate=0.47). Evidence: EP_S04_W03_D2_SCI, EP_S04_W04_D2_SCI, EP_S04_W05_D2_SCI, EP_S04_W06_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_04 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Frustrated_Agitated, English_Language=Engaged_Enthusiastic, History=Engaged_Enthusiastic. Overall Constructive Ratio: 81.2% (Total Masking Episodes: 6). Consolidated Longitudinal Pattern: in Science (Lab_Experiment), shifted to recurring Frustrated_Agitated (Negative_Needs_Support) starting at onset Week 3 through Week 8 with 6 emotion-masking sessions (audio_gate=0.47) [Evidence: EP_S04_W03_D2_SCI, EP_S04_W04_D2_SCI, EP_S04_W05_D2_SCI, EP_S04_W06_D2_SCI]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Science_Frustrated_Agitated",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3866.0,
+      "raw_top8_chunks_tokens": 966.5,
+      "gsw_entity_summary_tokens": 118.0,
+      "gsw_all_4_subject_cards_tokens": 110.0,
+      "reduction_vs_full_history_pct": 96.95,
+      "reduction_vs_top8_raw_rag_pct": 87.79
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9519
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2894,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9592
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3386,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9652
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3866,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9695
+      }
+    ]
+  },
+  "Student_05": {
+    "student_id": "Student_05",
+    "actor_id": 5,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.875,
+    "total_emotion_masking_episodes": 4,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Calm_Receptive",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": true,
+        "episode_id": "EP_S05_W03_D1_MATH"
+      },
+      {
+        "week": 7,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S05_W07_D1_MATH"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_05_MATH",
+        "subject": "Mathematics",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Anxious_Stressed",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Pop_Quiz",
+          "Worksheet_Drill"
+        ],
+        "onset_week": 3,
+        "last_active_week": 6,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 4,
+        "emotion_masking_episodes_count": 4,
+        "mean_confidence": 0.7823,
+        "mean_mscam_audio_gate": 0.9485,
+        "pattern_salience_score": 0.6125,
+        "evidence_episode_ids": [
+          "EP_S05_W03_D1_MATH",
+          "EP_S05_W04_D1_MATH",
+          "EP_S05_W05_D1_MATH",
+          "EP_S05_W06_D1_MATH"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Recurring Anxious_Stressed (Negative_Needs_Support) from onset Week 3 to Week 6 during Pop_Quiz, Worksheet_Drill, emotion_masking=4x (mean audio_gate=0.95); recovered to constructive engagement in Week 8. Evidence: EP_S05_W03_D1_MATH, EP_S05_W04_D1_MATH, EP_S05_W05_D1_MATH, EP_S05_W06_D1_MATH.",
+      "Science": "Science (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_05 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Engaged_Enthusiastic. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Calm_Receptive, English_Language=Engaged_Enthusiastic, History=Engaged_Enthusiastic. Overall Constructive Ratio: 87.5% (Total Masking Episodes: 4). Consolidated Longitudinal Pattern: in Mathematics (Pop_Quiz, Worksheet_Drill), shifted to recurring Anxious_Stressed (Negative_Needs_Support) starting at onset Week 3 through Week 6 with 4 emotion-masking sessions (audio_gate=0.95), followed by Week 8 recovery to constructive participation [Evidence: EP_S05_W03_D1_MATH, EP_S05_W04_D1_MATH, EP_S05_W05_D1_MATH, EP_S05_W06_D1_MATH]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Mathematics_Anxious_Stressed",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3846.0,
+      "raw_top8_chunks_tokens": 961.5,
+      "gsw_entity_summary_tokens": 129.0,
+      "gsw_all_4_subject_cards_tokens": 120.0,
+      "reduction_vs_full_history_pct": 96.65,
+      "reduction_vs_top8_raw_rag_pct": 86.58
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9511
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2894,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9585
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3376,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9645
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3846,
+        "gsw_workspace_tokens": 129,
+        "compression_ratio": 0.9665
+      }
+    ]
+  },
+  "Student_06": {
+    "student_id": "Student_06",
+    "actor_id": 6,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.3125,
+    "total_emotion_masking_episodes": 6,
+    "predominant_state_by_subject": {
+      "Mathematics": "Anxious_Stressed",
+      "Science": "Frustrated_Agitated",
+      "English_Language": "Frustrated_Agitated",
+      "History": "Frustrated_Agitated"
+    },
+    "weeks_1_2_baseline_states": [
+      "Frustrated_Agitated",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": true,
+        "episode_id": "EP_S06_W03_D1_MATH"
+      },
+      {
+        "week": 3,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W03_D2_SCI"
+      },
+      {
+        "week": 3,
+        "subject": "English_Language",
+        "activity_type": "Guided_Practice",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W03_D3_ENG"
+      },
+      {
+        "week": 3,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Focused_Attentive",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W03_D4_HIST"
+      },
+      {
+        "week": 4,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W04_D2_SCI"
+      },
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W04_D3_ENG"
+      },
+      {
+        "week": 4,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W04_D4_HIST"
+      },
+      {
+        "week": 5,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W05_D2_SCI"
+      },
+      {
+        "week": 5,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W05_D3_ENG"
+      },
+      {
+        "week": 5,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W05_D4_HIST"
+      },
+      {
+        "week": 6,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Confused_Startled",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W06_D2_SCI"
+      },
+      {
+        "week": 6,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W06_D3_ENG"
+      },
+      {
+        "week": 6,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W06_D4_HIST"
+      },
+      {
+        "week": 7,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S06_W07_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_06_MATH",
+        "subject": "Mathematics",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Anxious_Stressed",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Pop_Quiz",
+          "Worksheet_Drill"
+        ],
+        "onset_week": 3,
+        "last_active_week": 8,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 6,
+        "mean_confidence": 0.5334,
+        "mean_mscam_audio_gate": 0.4367,
+        "pattern_salience_score": 0.7125,
+        "evidence_episode_ids": [
+          "EP_S06_W03_D1_MATH",
+          "EP_S06_W04_D1_MATH",
+          "EP_S06_W05_D1_MATH",
+          "EP_S06_W06_D1_MATH",
+          "EP_S06_W07_D1_MATH",
+          "EP_S06_W08_D1_MATH"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S06_W01_D2_SCI",
+      "EP_S06_W01_D4_HIST",
+      "EP_S06_W02_D2_SCI",
+      "EP_S06_W02_D4_HIST",
+      "EP_S06_W03_D3_ENG",
+      "EP_S06_W04_D2_SCI",
+      "EP_S06_W04_D4_HIST",
+      "EP_S06_W05_D3_ENG",
+      "EP_S06_W06_D2_SCI",
+      "EP_S06_W06_D4_HIST",
+      "EP_S06_W07_D2_SCI",
+      "EP_S06_W07_D3_ENG",
+      "EP_S06_W07_D4_HIST",
+      "EP_S06_W08_D2_SCI",
+      "EP_S06_W08_D3_ENG",
+      "EP_S06_W08_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Anxious_Stressed): Recurring Anxious_Stressed (Negative_Needs_Support) from onset Week 3 to Week 8 during Pop_Quiz, Worksheet_Drill, emotion_masking=6x (mean audio_gate=0.44). Evidence: EP_S06_W03_D1_MATH, EP_S06_W04_D1_MATH, EP_S06_W05_D1_MATH, EP_S06_W06_D1_MATH.",
+      "Science": "Science (Predominant: Frustrated_Agitated): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 1 to Week 8 during Interactive_Lecture, Group_Discussion, Lab_Experiment, emotion_masking=0x. Evidence: EP_S06_W01_D2_SCI, EP_S06_W02_D2_SCI, EP_S06_W04_D2_SCI, EP_S06_W06_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Frustrated_Agitated): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 3 to Week 8 during Guided_Practice, Oral_Presentation, emotion_masking=0x. Evidence: EP_S06_W03_D3_ENG, EP_S06_W05_D3_ENG, EP_S06_W07_D3_ENG, EP_S06_W08_D3_ENG.",
+      "History": "History (Predominant: Frustrated_Agitated): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 1 to Week 8 during Interactive_Lecture, Afternoon_Lecture, Worksheet_Drill, Group_Discussion, emotion_masking=0x. Evidence: EP_S06_W01_D4_HIST, EP_S06_W02_D4_HIST, EP_S06_W04_D4_HIST, EP_S06_W06_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_06 | Weeks 1-8] Weeks 1-2 Baseline: Frustrated_Agitated, Engaged_Enthusiastic. Cross-Subject Predominant States: Mathematics=Anxious_Stressed, Science=Frustrated_Agitated, English_Language=Frustrated_Agitated, History=Frustrated_Agitated. Overall Constructive Ratio: 31.2% (Total Masking Episodes: 6). Consolidated Longitudinal Pattern: in Mathematics (Pop_Quiz, Worksheet_Drill), shifted to recurring Anxious_Stressed (Negative_Needs_Support) starting at onset Week 3 through Week 8 with 6 emotion-masking sessions (audio_gate=0.44) [Evidence: EP_S06_W03_D1_MATH, EP_S06_W04_D1_MATH, EP_S06_W05_D1_MATH, EP_S06_W06_D1_MATH]. Non-recurring fluctuations filtered: 16.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Mathematics_Anxious_Stressed",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3866.0,
+      "raw_top8_chunks_tokens": 966.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 166.0,
+      "reduction_vs_full_history_pct": 96.9,
+      "reduction_vs_top8_raw_rag_pct": 87.58
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9511
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2894,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9585
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3386,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9646
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3866,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.969
+      }
+    ]
+  },
+  "Student_07": {
+    "student_id": "Student_07",
+    "actor_id": 7,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.6562,
+    "total_emotion_masking_episodes": 6,
+    "predominant_state_by_subject": {
+      "Mathematics": "Calm_Receptive",
+      "Science": "Frustrated_Agitated",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Calm_Receptive"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": true,
+        "episode_id": "EP_S07_W03_D2_SCI"
+      },
+      {
+        "week": 6,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W06_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W06_D4_HIST"
+      },
+      {
+        "week": 7,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W07_D1_MATH"
+      },
+      {
+        "week": 7,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W07_D3_ENG"
+      },
+      {
+        "week": 7,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W07_D4_HIST"
+      },
+      {
+        "week": 8,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W08_D1_MATH"
+      },
+      {
+        "week": 8,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W08_D3_ENG"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S07_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_07_SCIE",
+        "subject": "Science",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Frustrated_Agitated",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Lab_Experiment"
+        ],
+        "onset_week": 3,
+        "last_active_week": 8,
+        "active_weeks": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 6,
+        "mean_confidence": 0.9534,
+        "mean_mscam_audio_gate": 0.686,
+        "pattern_salience_score": 0.8625,
+        "evidence_episode_ids": [
+          "EP_S07_W03_D2_SCI",
+          "EP_S07_W04_D2_SCI",
+          "EP_S07_W05_D2_SCI",
+          "EP_S07_W06_D2_SCI",
+          "EP_S07_W07_D2_SCI",
+          "EP_S07_W08_D2_SCI"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S07_W06_D1_MATH",
+      "EP_S07_W06_D4_HIST",
+      "EP_S07_W07_D3_ENG",
+      "EP_S07_W08_D1_MATH",
+      "EP_S07_W08_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Calm_Receptive): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S07_W06_D1_MATH, EP_S07_W08_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Frustrated_Agitated): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 3 to Week 8 during Lab_Experiment, emotion_masking=6x (mean audio_gate=0.69). Evidence: EP_S07_W03_D2_SCI, EP_S07_W04_D2_SCI, EP_S07_W05_D2_SCI, EP_S07_W06_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S07_W07_D3_ENG) filtered as non-recurring.",
+      "History": "History (Predominant: Calm_Receptive): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S07_W06_D4_HIST, EP_S07_W08_D4_HIST) filtered as non-recurring."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_07 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Engaged_Enthusiastic. Cross-Subject Predominant States: Mathematics=Calm_Receptive, Science=Frustrated_Agitated, English_Language=Engaged_Enthusiastic, History=Calm_Receptive. Overall Constructive Ratio: 65.6% (Total Masking Episodes: 6). Consolidated Longitudinal Pattern: in Science (Lab_Experiment), shifted to recurring Frustrated_Agitated (Negative_Needs_Support) starting at onset Week 3 through Week 8 with 6 emotion-masking sessions (audio_gate=0.69) [Evidence: EP_S07_W03_D2_SCI, EP_S07_W04_D2_SCI, EP_S07_W05_D2_SCI, EP_S07_W06_D2_SCI]. Non-recurring fluctuations filtered: 5.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Science_Frustrated_Agitated",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3866.0,
+      "raw_top8_chunks_tokens": 966.5,
+      "gsw_entity_summary_tokens": 118.0,
+      "gsw_all_4_subject_cards_tokens": 126.0,
+      "reduction_vs_full_history_pct": 96.95,
+      "reduction_vs_top8_raw_rag_pct": 87.79
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9519
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2894,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9592
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3386,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9652
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3866,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9695
+      }
+    ]
+  },
+  "Student_08": {
+    "student_id": "Student_08",
+    "actor_id": 8,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.9062,
+    "total_emotion_masking_episodes": 3,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Focused_Attentive"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 3,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": true,
+        "episode_id": "EP_S08_W03_D2_SCI"
+      },
+      {
+        "week": 6,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Frustrated_Agitated",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S08_W06_D2_SCI"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_08_SCIE",
+        "subject": "Science",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Frustrated_Agitated",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Lab_Experiment"
+        ],
+        "onset_week": 3,
+        "last_active_week": 5,
+        "active_weeks": [
+          3,
+          4,
+          5
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 3,
+        "emotion_masking_episodes_count": 3,
+        "mean_confidence": 0.8212,
+        "mean_mscam_audio_gate": 0.8673,
+        "pattern_salience_score": 0.6562,
+        "evidence_episode_ids": [
+          "EP_S08_W03_D2_SCI",
+          "EP_S08_W04_D2_SCI",
+          "EP_S08_W05_D2_SCI"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Recurring Frustrated_Agitated (Negative_Needs_Support) from onset Week 3 to Week 5 during Lab_Experiment, emotion_masking=3x (mean audio_gate=0.87); recovered to constructive engagement in Week 8. Evidence: EP_S08_W03_D2_SCI, EP_S08_W04_D2_SCI, EP_S08_W05_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_08 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Engaged_Enthusiastic, English_Language=Engaged_Enthusiastic, History=Focused_Attentive. Overall Constructive Ratio: 90.6% (Total Masking Episodes: 3). Consolidated Longitudinal Pattern: in Science (Lab_Experiment), shifted to recurring Frustrated_Agitated (Negative_Needs_Support) starting at onset Week 3 through Week 5 with 3 emotion-masking sessions (audio_gate=0.87), followed by Week 8 recovery to constructive participation [Evidence: EP_S08_W03_D2_SCI, EP_S08_W04_D2_SCI, EP_S08_W05_D2_SCI]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Science_Frustrated_Agitated",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3836.0,
+      "raw_top8_chunks_tokens": 959.0,
+      "gsw_entity_summary_tokens": 125.0,
+      "gsw_all_4_subject_cards_tokens": 116.0,
+      "reduction_vs_full_history_pct": 96.74,
+      "reduction_vs_top8_raw_rag_pct": 86.97
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1440,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9354
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1928,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9518
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2412,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9519
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2884,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9598
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3366,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9655
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3836,
+        "gsw_workspace_tokens": 125,
+        "compression_ratio": 0.9674
+      }
+    ]
+  },
+  "Student_09": {
+    "student_id": "Student_09",
+    "actor_id": 9,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8125,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Calm_Receptive",
+      "Science": "Calm_Receptive",
+      "English_Language": "Focused_Attentive",
+      "History": "Fatigued_Disengaged"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 2,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S09_W02_D4_HIST"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S09_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_09_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Fatigued_Disengaged",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Afternoon_Lecture",
+          "Worksheet_Drill"
+        ],
+        "onset_week": 2,
+        "last_active_week": 7,
+        "active_weeks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.9194,
+        "mean_mscam_audio_gate": 0.4401,
+        "pattern_salience_score": 0.6125,
+        "evidence_episode_ids": [
+          "EP_S09_W02_D4_HIST",
+          "EP_S09_W03_D4_HIST",
+          "EP_S09_W04_D4_HIST",
+          "EP_S09_W05_D4_HIST",
+          "EP_S09_W06_D4_HIST",
+          "EP_S09_W07_D4_HIST"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Fatigued_Disengaged): Recurring Fatigued_Disengaged (Negative_Needs_Support) from onset Week 2 to Week 7 during Afternoon_Lecture, Worksheet_Drill, emotion_masking=0x; recovered to constructive engagement in Week 8. Evidence: EP_S09_W02_D4_HIST, EP_S09_W03_D4_HIST, EP_S09_W04_D4_HIST, EP_S09_W05_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_09 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Calm_Receptive, Science=Calm_Receptive, English_Language=Focused_Attentive, History=Fatigued_Disengaged. Overall Constructive Ratio: 81.2% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: in History (Afternoon_Lecture, Worksheet_Drill), shifted to recurring Fatigued_Disengaged (Negative_Needs_Support) starting at onset Week 2 through Week 7 without recurring emotion masking, followed by Week 8 recovery to constructive participation [Evidence: EP_S09_W02_D4_HIST, EP_S09_W03_D4_HIST, EP_S09_W04_D4_HIST, EP_S09_W05_D4_HIST]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Fatigued_Disengaged",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 112.0,
+      "reduction_vs_full_history_pct": 96.85,
+      "reduction_vs_top8_raw_rag_pct": 87.39
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 109,
+        "compression_ratio": 0.9429
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9534
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9611
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9667
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9685
+      }
+    ]
+  },
+  "Student_10": {
+    "student_id": "Student_10",
+    "actor_id": 10,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8125,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Focused_Attentive",
+      "History": "Fatigued_Disengaged"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Focused_Attentive",
+      "Calm_Receptive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 2,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S10_W02_D4_HIST"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Focused_Attentive",
+        "emotion_masking": false,
+        "episode_id": "EP_S10_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_10_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Fatigued_Disengaged",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Afternoon_Lecture",
+          "Worksheet_Drill"
+        ],
+        "onset_week": 2,
+        "last_active_week": 7,
+        "active_weeks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 6,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.9402,
+        "mean_mscam_audio_gate": 0.44,
+        "pattern_salience_score": 0.6125,
+        "evidence_episode_ids": [
+          "EP_S10_W02_D4_HIST",
+          "EP_S10_W03_D4_HIST",
+          "EP_S10_W04_D4_HIST",
+          "EP_S10_W05_D4_HIST",
+          "EP_S10_W06_D4_HIST",
+          "EP_S10_W07_D4_HIST"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Fatigued_Disengaged): Recurring Fatigued_Disengaged (Negative_Needs_Support) from onset Week 2 to Week 7 during Afternoon_Lecture, Worksheet_Drill, emotion_masking=0x; recovered to constructive engagement in Week 8. Evidence: EP_S10_W02_D4_HIST, EP_S10_W03_D4_HIST, EP_S10_W04_D4_HIST, EP_S10_W05_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_10 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Focused_Attentive, History=Fatigued_Disengaged. Overall Constructive Ratio: 81.2% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: in History (Afternoon_Lecture, Worksheet_Drill), shifted to recurring Fatigued_Disengaged (Negative_Needs_Support) starting at onset Week 2 through Week 7 without recurring emotion masking, followed by Week 8 recovery to constructive participation [Evidence: EP_S10_W02_D4_HIST, EP_S10_W03_D4_HIST, EP_S10_W04_D4_HIST, EP_S10_W05_D4_HIST]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Fatigued_Disengaged",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 112.0,
+      "reduction_vs_full_history_pct": 96.85,
+      "reduction_vs_top8_raw_rag_pct": 87.39
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 109,
+        "compression_ratio": 0.9429
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9534
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9611
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9667
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9685
+      }
+    ]
+  },
+  "Student_11": {
+    "student_id": "Student_11",
+    "actor_id": 11,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8438,
+    "total_emotion_masking_episodes": 5,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Confused_Startled",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Engaged_Enthusiastic"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": true,
+        "episode_id": "EP_S11_W04_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_11_ENGL",
+        "subject": "English_Language",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Confused_Startled",
+        "valence_group": "Neutral_Needs_Clarification",
+        "trigger_activities": [
+          "Oral_Presentation"
+        ],
+        "onset_week": 4,
+        "last_active_week": 8,
+        "active_weeks": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 5,
+        "emotion_masking_episodes_count": 5,
+        "mean_confidence": 0.6535,
+        "mean_mscam_audio_gate": 0.935,
+        "pattern_salience_score": 0.7937,
+        "evidence_episode_ids": [
+          "EP_S11_W04_D3_ENG",
+          "EP_S11_W05_D3_ENG",
+          "EP_S11_W06_D3_ENG",
+          "EP_S11_W07_D3_ENG",
+          "EP_S11_W08_D3_ENG"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Confused_Startled): Recurring Confused_Startled (Neutral_Needs_Clarification) from onset Week 4 to Week 8 during Oral_Presentation, emotion_masking=5x (mean audio_gate=0.94). Evidence: EP_S11_W04_D3_ENG, EP_S11_W05_D3_ENG, EP_S11_W06_D3_ENG, EP_S11_W07_D3_ENG.",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_11 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Confused_Startled, History=Engaged_Enthusiastic. Overall Constructive Ratio: 84.4% (Total Masking Episodes: 5). Consolidated Longitudinal Pattern: in English_Language (Oral_Presentation), shifted to recurring Confused_Startled (Neutral_Needs_Clarification) starting at onset Week 4 through Week 8 with 5 emotion-masking sessions (audio_gate=0.94) [Evidence: EP_S11_W04_D3_ENG, EP_S11_W05_D3_ENG, EP_S11_W06_D3_ENG, EP_S11_W07_D3_ENG]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_English_Language_Confused_Startled",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3856.0,
+      "raw_top8_chunks_tokens": 964.0,
+      "gsw_entity_summary_tokens": 118.0,
+      "gsw_all_4_subject_cards_tokens": 110.0,
+      "reduction_vs_full_history_pct": 96.94,
+      "reduction_vs_top8_raw_rag_pct": 87.76
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1918,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9515
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2402,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9613
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2884,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9598
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3376,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.965
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3856,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9694
+      }
+    ]
+  },
+  "Student_12": {
+    "student_id": "Student_12",
+    "actor_id": 12,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8438,
+    "total_emotion_masking_episodes": 5,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Confused_Startled",
+      "History": "Focused_Attentive"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Focused_Attentive",
+      "Calm_Receptive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": true,
+        "episode_id": "EP_S12_W04_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_12_ENGL",
+        "subject": "English_Language",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Confused_Startled",
+        "valence_group": "Neutral_Needs_Clarification",
+        "trigger_activities": [
+          "Oral_Presentation"
+        ],
+        "onset_week": 4,
+        "last_active_week": 8,
+        "active_weeks": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 5,
+        "emotion_masking_episodes_count": 5,
+        "mean_confidence": 0.9275,
+        "mean_mscam_audio_gate": 0.9642,
+        "pattern_salience_score": 0.7937,
+        "evidence_episode_ids": [
+          "EP_S12_W04_D3_ENG",
+          "EP_S12_W05_D3_ENG",
+          "EP_S12_W06_D3_ENG",
+          "EP_S12_W07_D3_ENG",
+          "EP_S12_W08_D3_ENG"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Confused_Startled): Recurring Confused_Startled (Neutral_Needs_Clarification) from onset Week 4 to Week 8 during Oral_Presentation, emotion_masking=5x (mean audio_gate=0.96). Evidence: EP_S12_W04_D3_ENG, EP_S12_W05_D3_ENG, EP_S12_W06_D3_ENG, EP_S12_W07_D3_ENG.",
+      "History": "History (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_12 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Engaged_Enthusiastic, English_Language=Confused_Startled, History=Focused_Attentive. Overall Constructive Ratio: 84.4% (Total Masking Episodes: 5). Consolidated Longitudinal Pattern: in English_Language (Oral_Presentation), shifted to recurring Confused_Startled (Neutral_Needs_Clarification) starting at onset Week 4 through Week 8 with 5 emotion-masking sessions (audio_gate=0.96) [Evidence: EP_S12_W04_D3_ENG, EP_S12_W05_D3_ENG, EP_S12_W06_D3_ENG, EP_S12_W07_D3_ENG]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_English_Language_Confused_Startled",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3856.0,
+      "raw_top8_chunks_tokens": 964.0,
+      "gsw_entity_summary_tokens": 118.0,
+      "gsw_all_4_subject_cards_tokens": 110.0,
+      "reduction_vs_full_history_pct": 96.94,
+      "reduction_vs_top8_raw_rag_pct": 87.76
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1918,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9515
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2402,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9613
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2884,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9598
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3376,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.965
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3856,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9694
+      }
+    ]
+  },
+  "Student_13": {
+    "student_id": "Student_13",
+    "actor_id": 13,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.9688,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Focused_Attentive",
+      "Fatigued_Disengaged"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 2,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S13_W02_D4_HIST"
+      },
+      {
+        "week": 3,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Focused_Attentive",
+        "emotion_masking": false,
+        "episode_id": "EP_S13_W03_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [],
+    "filtered_transient_episode_ids": [
+      "EP_S13_W02_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S13_W02_D4_HIST) filtered as non-recurring."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_13 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Engaged_Enthusiastic, History=Engaged_Enthusiastic. Overall Constructive Ratio: 96.9% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: No recurring negative affective shift detected across Weeks 1-8; Student_13 maintained stable constructive engagement (1 isolated daily fluctuations filtered as non-recurring).",
+    "pedagogical_focus_tag": "Consistent_Constructive_Monitoring",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 93.0,
+      "gsw_all_4_subject_cards_tokens": 92.0,
+      "reduction_vs_full_history_pct": 97.56,
+      "reduction_vs_top8_raw_rag_pct": 90.23
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9674
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9721
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9756
+      }
+    ]
+  },
+  "Student_14": {
+    "student_id": "Student_14",
+    "actor_id": 14,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.5312,
+    "total_emotion_masking_episodes": 2,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Calm_Receptive",
+      "History": "Fatigued_Disengaged"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 2,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W02_D4_HIST"
+      },
+      {
+        "week": 3,
+        "subject": "English_Language",
+        "activity_type": "Guided_Practice",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W03_D3_ENG"
+      },
+      {
+        "week": 4,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S14_W04_D2_SCI"
+      },
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W04_D3_ENG"
+      },
+      {
+        "week": 5,
+        "subject": "Mathematics",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W05_D1_MATH"
+      },
+      {
+        "week": 5,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W05_D2_SCI"
+      },
+      {
+        "week": 5,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S14_W05_D3_ENG"
+      },
+      {
+        "week": 6,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W06_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W06_D2_SCI"
+      },
+      {
+        "week": 6,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W06_D3_ENG"
+      },
+      {
+        "week": 7,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W07_D1_MATH"
+      },
+      {
+        "week": 7,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W07_D2_SCI"
+      },
+      {
+        "week": 7,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W07_D3_ENG"
+      },
+      {
+        "week": 8,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Confused_Startled",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W08_D1_MATH"
+      },
+      {
+        "week": 8,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W08_D2_SCI"
+      },
+      {
+        "week": 8,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S14_W08_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_14_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Fatigued_Disengaged",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Afternoon_Lecture",
+          "Worksheet_Drill",
+          "Group_Discussion"
+        ],
+        "onset_week": 2,
+        "last_active_week": 8,
+        "active_weeks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 7,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.911,
+        "mean_mscam_audio_gate": 0.4393,
+        "pattern_salience_score": 0.6438,
+        "evidence_episode_ids": [
+          "EP_S14_W02_D4_HIST",
+          "EP_S14_W03_D4_HIST",
+          "EP_S14_W04_D4_HIST",
+          "EP_S14_W05_D4_HIST",
+          "EP_S14_W06_D4_HIST",
+          "EP_S14_W07_D4_HIST"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S14_W03_D3_ENG",
+      "EP_S14_W04_D2_SCI",
+      "EP_S14_W05_D1_MATH",
+      "EP_S14_W05_D3_ENG",
+      "EP_S14_W06_D2_SCI",
+      "EP_S14_W07_D1_MATH",
+      "EP_S14_W07_D3_ENG",
+      "EP_S14_W08_D2_SCI"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S14_W05_D1_MATH, EP_S14_W07_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Predominantly constructive with 3 isolated transient fluctuation(s) (EP_S14_W04_D2_SCI, EP_S14_W06_D2_SCI) filtered as non-recurring.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Recurring Fatigued_Disengaged (Negative_Needs_Support) from onset Week 3 to Week 7 during Guided_Practice, Oral_Presentation, emotion_masking=1x (mean audio_gate=0.60); recovered to constructive engagement in Week 8. Evidence: EP_S14_W03_D3_ENG, EP_S14_W05_D3_ENG, EP_S14_W07_D3_ENG.",
+      "History": "History (Predominant: Fatigued_Disengaged): Recurring Fatigued_Disengaged (Negative_Needs_Support) from onset Week 2 to Week 8 during Afternoon_Lecture, Worksheet_Drill, Group_Discussion, emotion_masking=0x. Evidence: EP_S14_W02_D4_HIST, EP_S14_W03_D4_HIST, EP_S14_W04_D4_HIST, EP_S14_W05_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_14 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Calm_Receptive, History=Fatigued_Disengaged. Overall Constructive Ratio: 53.1% (Total Masking Episodes: 2). Consolidated Longitudinal Pattern: in History (Afternoon_Lecture, Worksheet_Drill, Group_Discussion), shifted to recurring Fatigued_Disengaged (Negative_Needs_Support) starting at onset Week 2 through Week 8 without recurring emotion masking [Evidence: EP_S14_W02_D4_HIST, EP_S14_W03_D4_HIST, EP_S14_W04_D4_HIST, EP_S14_W05_D4_HIST]. Non-recurring fluctuations filtered: 8.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Fatigued_Disengaged",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3826.0,
+      "raw_top8_chunks_tokens": 956.5,
+      "gsw_entity_summary_tokens": 113.0,
+      "gsw_all_4_subject_cards_tokens": 148.0,
+      "reduction_vs_full_history_pct": 97.05,
+      "reduction_vs_top8_raw_rag_pct": 88.19
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1918,
+        "gsw_workspace_tokens": 109,
+        "compression_ratio": 0.9432
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2402,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9538
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2874,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9614
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3356,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9669
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3826,
+        "gsw_workspace_tokens": 113,
+        "compression_ratio": 0.9705
+      }
+    ]
+  },
+  "Student_15": {
+    "student_id": "Student_15",
+    "actor_id": 15,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.9688,
+    "total_emotion_masking_episodes": 1,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Focused_Attentive",
+      "Calm_Receptive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": true,
+        "episode_id": "EP_S15_W04_D3_ENG"
+      },
+      {
+        "week": 5,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Confused_Startled",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S15_W05_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [],
+    "filtered_transient_episode_ids": [
+      "EP_S15_W04_D3_ENG"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S15_W04_D3_ENG) filtered as non-recurring.",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_15 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Engaged_Enthusiastic, History=Engaged_Enthusiastic. Overall Constructive Ratio: 96.9% (Total Masking Episodes: 1). Consolidated Longitudinal Pattern: No recurring negative affective shift detected across Weeks 1-8; Student_15 maintained stable constructive engagement (1 isolated daily fluctuations filtered as non-recurring).",
+    "pedagogical_focus_tag": "Consistent_Constructive_Monitoring",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3816.0,
+      "raw_top8_chunks_tokens": 954.0,
+      "gsw_entity_summary_tokens": 93.0,
+      "gsw_all_4_subject_cards_tokens": 92.0,
+      "reduction_vs_full_history_pct": 97.56,
+      "reduction_vs_top8_raw_rag_pct": 90.25
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1918,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9515
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2392,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9611
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2864,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9675
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3346,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9722
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3816,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9756
+      }
+    ]
+  },
+  "Student_16": {
+    "student_id": "Student_16",
+    "actor_id": 16,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8438,
+    "total_emotion_masking_episodes": 5,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Confused_Startled",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Focused_Attentive",
+      "Calm_Receptive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": true,
+        "episode_id": "EP_S16_W04_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_16_ENGL",
+        "subject": "English_Language",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Confused_Startled",
+        "valence_group": "Neutral_Needs_Clarification",
+        "trigger_activities": [
+          "Oral_Presentation"
+        ],
+        "onset_week": 4,
+        "last_active_week": 8,
+        "active_weeks": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 5,
+        "emotion_masking_episodes_count": 5,
+        "mean_confidence": 0.9589,
+        "mean_mscam_audio_gate": 0.9649,
+        "pattern_salience_score": 0.7937,
+        "evidence_episode_ids": [
+          "EP_S16_W04_D3_ENG",
+          "EP_S16_W05_D3_ENG",
+          "EP_S16_W06_D3_ENG",
+          "EP_S16_W07_D3_ENG",
+          "EP_S16_W08_D3_ENG"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Confused_Startled): Recurring Confused_Startled (Neutral_Needs_Clarification) from onset Week 4 to Week 8 during Oral_Presentation, emotion_masking=5x (mean audio_gate=0.96). Evidence: EP_S16_W04_D3_ENG, EP_S16_W05_D3_ENG, EP_S16_W06_D3_ENG, EP_S16_W07_D3_ENG.",
+      "History": "History (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes)."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_16 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Confused_Startled, History=Engaged_Enthusiastic. Overall Constructive Ratio: 84.4% (Total Masking Episodes: 5). Consolidated Longitudinal Pattern: in English_Language (Oral_Presentation), shifted to recurring Confused_Startled (Neutral_Needs_Clarification) starting at onset Week 4 through Week 8 with 5 emotion-masking sessions (audio_gate=0.96) [Evidence: EP_S16_W04_D3_ENG, EP_S16_W05_D3_ENG, EP_S16_W06_D3_ENG, EP_S16_W07_D3_ENG]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_English_Language_Confused_Startled",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3856.0,
+      "raw_top8_chunks_tokens": 964.0,
+      "gsw_entity_summary_tokens": 118.0,
+      "gsw_all_4_subject_cards_tokens": 110.0,
+      "reduction_vs_full_history_pct": 96.94,
+      "reduction_vs_top8_raw_rag_pct": 87.76
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1918,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9515
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2402,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9613
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2884,
+        "gsw_workspace_tokens": 116,
+        "compression_ratio": 0.9598
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3376,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.965
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3856,
+        "gsw_workspace_tokens": 118,
+        "compression_ratio": 0.9694
+      }
+    ]
+  },
+  "Student_17": {
+    "student_id": "Student_17",
+    "actor_id": 17,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.25,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Fatigued_Disengaged",
+      "English_Language": "Engaged_Enthusiastic",
+      "History": "Bored_Averse"
+    },
+    "weeks_1_2_baseline_states": [
+      "Focused_Attentive",
+      "Fatigued_Disengaged",
+      "Engaged_Enthusiastic"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 5,
+        "subject": "Mathematics",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S17_W05_D1_MATH"
+      },
+      {
+        "week": 5,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": false,
+        "episode_id": "EP_S17_W05_D3_ENG"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_17_SCIE",
+        "subject": "Science",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Fatigued_Disengaged",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Interactive_Lecture",
+          "Group_Discussion",
+          "Lab_Experiment"
+        ],
+        "onset_week": 1,
+        "last_active_week": 8,
+        "active_weeks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 8,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.7003,
+        "mean_mscam_audio_gate": 0.4393,
+        "pattern_salience_score": 0.45,
+        "evidence_episode_ids": [
+          "EP_S17_W01_D2_SCI",
+          "EP_S17_W02_D2_SCI",
+          "EP_S17_W03_D2_SCI",
+          "EP_S17_W04_D2_SCI",
+          "EP_S17_W05_D2_SCI",
+          "EP_S17_W06_D2_SCI"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S17_W01_D4_HIST",
+      "EP_S17_W02_D4_HIST",
+      "EP_S17_W03_D4_HIST",
+      "EP_S17_W04_D4_HIST",
+      "EP_S17_W05_D1_MATH",
+      "EP_S17_W05_D3_ENG",
+      "EP_S17_W05_D4_HIST",
+      "EP_S17_W06_D1_MATH",
+      "EP_S17_W06_D3_ENG",
+      "EP_S17_W06_D4_HIST",
+      "EP_S17_W07_D1_MATH",
+      "EP_S17_W07_D3_ENG",
+      "EP_S17_W08_D1_MATH",
+      "EP_S17_W08_D3_ENG"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Predominantly constructive with 4 isolated transient fluctuation(s) (EP_S17_W05_D1_MATH, EP_S17_W06_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Fatigued_Disengaged): Recurring Fatigued_Disengaged (Negative_Needs_Support) from onset Week 1 to Week 8 during Interactive_Lecture, Group_Discussion, Lab_Experiment, emotion_masking=0x. Evidence: EP_S17_W01_D2_SCI, EP_S17_W02_D2_SCI, EP_S17_W03_D2_SCI, EP_S17_W04_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Engaged_Enthusiastic): Predominantly constructive with 4 isolated transient fluctuation(s) (EP_S17_W05_D3_ENG, EP_S17_W06_D3_ENG) filtered as non-recurring.",
+      "History": "History (Predominant: Bored_Averse): Recurring Bored_Averse (Negative_Needs_Support) from onset Week 1 to Week 8 during Interactive_Lecture, Afternoon_Lecture, Worksheet_Drill, Group_Discussion, emotion_masking=0x. Evidence: EP_S17_W01_D4_HIST, EP_S17_W02_D4_HIST, EP_S17_W03_D4_HIST, EP_S17_W04_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_17 | Weeks 1-8] Weeks 1-2 Baseline: Focused_Attentive, Fatigued_Disengaged. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Fatigued_Disengaged, English_Language=Engaged_Enthusiastic, History=Bored_Averse. Overall Constructive Ratio: 25.0% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: in Science (Interactive_Lecture, Group_Discussion, Lab_Experiment), shifted to recurring Fatigued_Disengaged (Negative_Needs_Support) starting at onset Week 1 through Week 8 without recurring emotion masking [Evidence: EP_S17_W01_D2_SCI, EP_S17_W02_D2_SCI, EP_S17_W03_D2_SCI, EP_S17_W04_D2_SCI]. Non-recurring fluctuations filtered: 14.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_Science_Fatigued_Disengaged",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 113.0,
+      "gsw_all_4_subject_cards_tokens": 138.0,
+      "reduction_vs_full_history_pct": 97.03,
+      "reduction_vs_top8_raw_rag_pct": 88.12
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9674
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 113,
+        "compression_ratio": 0.9661
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 113,
+        "compression_ratio": 0.9703
+      }
+    ]
+  },
+  "Student_18": {
+    "student_id": "Student_18",
+    "actor_id": 18,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.7188,
+    "total_emotion_masking_episodes": 4,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Calm_Receptive",
+      "History": "Bored_Averse"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Focused_Attentive",
+      "Calm_Receptive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S18_W04_D4_HIST"
+      },
+      {
+        "week": 5,
+        "subject": "Mathematics",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S18_W05_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Focused_Attentive",
+        "emotion_masking": false,
+        "episode_id": "EP_S18_W06_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S18_W06_D3_ENG"
+      },
+      {
+        "week": 7,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S18_W07_D2_SCI"
+      },
+      {
+        "week": 7,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Calm_Receptive",
+        "emotion_masking": false,
+        "episode_id": "EP_S18_W07_D3_ENG"
+      },
+      {
+        "week": 8,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S18_W08_D1_MATH"
+      },
+      {
+        "week": 8,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Fatigued_Disengaged",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S18_W08_D2_SCI"
+      },
+      {
+        "week": 8,
+        "subject": "English_Language",
+        "activity_type": "Oral_Presentation",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S18_W08_D3_ENG"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S18_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_18_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Bored_Averse",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Worksheet_Drill",
+          "Afternoon_Lecture"
+        ],
+        "onset_week": 4,
+        "last_active_week": 7,
+        "active_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 4,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.9359,
+        "mean_mscam_audio_gate": 0.4365,
+        "pattern_salience_score": 0.475,
+        "evidence_episode_ids": [
+          "EP_S18_W04_D4_HIST",
+          "EP_S18_W05_D4_HIST",
+          "EP_S18_W06_D4_HIST",
+          "EP_S18_W07_D4_HIST"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S18_W05_D1_MATH",
+      "EP_S18_W06_D3_ENG",
+      "EP_S18_W07_D2_SCI",
+      "EP_S18_W08_D1_MATH",
+      "EP_S18_W08_D3_ENG"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S18_W05_D1_MATH, EP_S18_W08_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S18_W07_D2_SCI) filtered as non-recurring.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S18_W06_D3_ENG, EP_S18_W08_D3_ENG) filtered as non-recurring.",
+      "History": "History (Predominant: Bored_Averse): Recurring Bored_Averse (Negative_Needs_Support) from onset Week 4 to Week 7 during Worksheet_Drill, Afternoon_Lecture, emotion_masking=0x; recovered to constructive engagement in Week 8. Evidence: EP_S18_W04_D4_HIST, EP_S18_W05_D4_HIST, EP_S18_W06_D4_HIST, EP_S18_W07_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_18 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Calm_Receptive, History=Bored_Averse. Overall Constructive Ratio: 71.9% (Total Masking Episodes: 4). Consolidated Longitudinal Pattern: in History (Worksheet_Drill, Afternoon_Lecture), shifted to recurring Bored_Averse (Negative_Needs_Support) starting at onset Week 4 through Week 7 without recurring emotion masking, followed by Week 8 recovery to constructive participation [Evidence: EP_S18_W04_D4_HIST, EP_S18_W05_D4_HIST, EP_S18_W06_D4_HIST, EP_S18_W07_D4_HIST]. Non-recurring fluctuations filtered: 5.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Bored_Averse",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3846.0,
+      "raw_top8_chunks_tokens": 961.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 128.0,
+      "reduction_vs_full_history_pct": 96.88,
+      "reduction_vs_top8_raw_rag_pct": 87.52
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2864,
+        "gsw_workspace_tokens": 109,
+        "compression_ratio": 0.9619
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3356,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9669
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3846,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9688
+      }
+    ]
+  },
+  "Student_19": {
+    "student_id": "Student_19",
+    "actor_id": 19,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8125,
+    "total_emotion_masking_episodes": 2,
+    "predominant_state_by_subject": {
+      "Mathematics": "Calm_Receptive",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Calm_Receptive",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 6,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S19_W06_D2_SCI"
+      },
+      {
+        "week": 6,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S19_W06_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [],
+    "filtered_transient_episode_ids": [
+      "EP_S19_W06_D2_SCI",
+      "EP_S19_W06_D4_HIST",
+      "EP_S19_W07_D2_SCI",
+      "EP_S19_W07_D4_HIST",
+      "EP_S19_W08_D2_SCI",
+      "EP_S19_W08_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Predominantly constructive with 3 isolated transient fluctuation(s) (EP_S19_W06_D2_SCI, EP_S19_W07_D2_SCI) filtered as non-recurring.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Predominantly constructive with 3 isolated transient fluctuation(s) (EP_S19_W06_D4_HIST, EP_S19_W07_D4_HIST) filtered as non-recurring."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_19 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Calm_Receptive, Science=Engaged_Enthusiastic, English_Language=Calm_Receptive, History=Engaged_Enthusiastic. Overall Constructive Ratio: 81.2% (Total Masking Episodes: 2). Consolidated Longitudinal Pattern: No recurring negative affective shift detected across Weeks 1-8; Student_19 maintained stable constructive engagement (6 isolated daily fluctuations filtered as non-recurring).",
+    "pedagogical_focus_tag": "Consistent_Constructive_Monitoring",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3826.0,
+      "raw_top8_chunks_tokens": 956.5,
+      "gsw_entity_summary_tokens": 93.0,
+      "gsw_all_4_subject_cards_tokens": 100.0,
+      "reduction_vs_full_history_pct": 97.57,
+      "reduction_vs_top8_raw_rag_pct": 90.28
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2874,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9676
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3356,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9723
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3826,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9757
+      }
+    ]
+  },
+  "Student_20": {
+    "student_id": "Student_20",
+    "actor_id": 20,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.875,
+    "total_emotion_masking_episodes": 4,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Engaged_Enthusiastic",
+      "English_Language": "Calm_Receptive",
+      "History": "Engaged_Enthusiastic"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 7,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Engaged_Enthusiastic",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S20_W07_D2_SCI"
+      },
+      {
+        "week": 7,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Fatigued_Disengaged",
+        "emotion_masking": true,
+        "episode_id": "EP_S20_W07_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [],
+    "filtered_transient_episode_ids": [
+      "EP_S20_W07_D2_SCI",
+      "EP_S20_W07_D4_HIST",
+      "EP_S20_W08_D2_SCI",
+      "EP_S20_W08_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Engaged_Enthusiastic): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S20_W07_D2_SCI, EP_S20_W08_D2_SCI) filtered as non-recurring.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Engaged_Enthusiastic): Predominantly constructive with 2 isolated transient fluctuation(s) (EP_S20_W07_D4_HIST, EP_S20_W08_D4_HIST) filtered as non-recurring."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_20 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Engaged_Enthusiastic, English_Language=Calm_Receptive, History=Engaged_Enthusiastic. Overall Constructive Ratio: 87.5% (Total Masking Episodes: 4). Consolidated Longitudinal Pattern: No recurring negative affective shift detected across Weeks 1-8; Student_20 maintained stable constructive engagement (4 isolated daily fluctuations filtered as non-recurring).",
+    "pedagogical_focus_tag": "Consistent_Constructive_Monitoring",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3846.0,
+      "raw_top8_chunks_tokens": 961.5,
+      "gsw_entity_summary_tokens": 93.0,
+      "gsw_all_4_subject_cards_tokens": 100.0,
+      "reduction_vs_full_history_pct": 97.58,
+      "reduction_vs_top8_raw_rag_pct": 90.33
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9674
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3356,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9723
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3846,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9758
+      }
+    ]
+  },
+  "Student_21": {
+    "student_id": "Student_21",
+    "actor_id": 21,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8438,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Focused_Attentive",
+      "English_Language": "Focused_Attentive",
+      "History": "Bored_Averse"
+    },
+    "weeks_1_2_baseline_states": [
+      "Focused_Attentive",
+      "Engaged_Enthusiastic",
+      "Calm_Receptive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S21_W04_D4_HIST"
+      },
+      {
+        "week": 5,
+        "subject": "Mathematics",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S21_W05_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Focused_Attentive",
+        "emotion_masking": false,
+        "episode_id": "EP_S21_W06_D1_MATH"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S21_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_21_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Bored_Averse",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Worksheet_Drill",
+          "Afternoon_Lecture"
+        ],
+        "onset_week": 4,
+        "last_active_week": 7,
+        "active_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 4,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.7542,
+        "mean_mscam_audio_gate": 0.4393,
+        "pattern_salience_score": 0.475,
+        "evidence_episode_ids": [
+          "EP_S21_W04_D4_HIST",
+          "EP_S21_W05_D4_HIST",
+          "EP_S21_W06_D4_HIST",
+          "EP_S21_W07_D4_HIST"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S21_W05_D1_MATH"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S21_W05_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Bored_Averse): Recurring Bored_Averse (Negative_Needs_Support) from onset Week 4 to Week 7 during Worksheet_Drill, Afternoon_Lecture, emotion_masking=0x; recovered to constructive engagement in Week 8. Evidence: EP_S21_W04_D4_HIST, EP_S21_W05_D4_HIST, EP_S21_W06_D4_HIST, EP_S21_W07_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_21 | Weeks 1-8] Weeks 1-2 Baseline: Focused_Attentive, Engaged_Enthusiastic. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Focused_Attentive, English_Language=Focused_Attentive, History=Bored_Averse. Overall Constructive Ratio: 84.4% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: in History (Worksheet_Drill, Afternoon_Lecture), shifted to recurring Bored_Averse (Negative_Needs_Support) starting at onset Week 4 through Week 7 without recurring emotion masking, followed by Week 8 recovery to constructive participation [Evidence: EP_S21_W04_D4_HIST, EP_S21_W05_D4_HIST, EP_S21_W06_D4_HIST, EP_S21_W07_D4_HIST]. Non-recurring fluctuations filtered: 1.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Bored_Averse",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 116.0,
+      "reduction_vs_full_history_pct": 96.85,
+      "reduction_vs_top8_raw_rag_pct": 87.39
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 109,
+        "compression_ratio": 0.9618
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9667
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9685
+      }
+    ]
+  },
+  "Student_22": {
+    "student_id": "Student_22",
+    "actor_id": 22,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.8438,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Calm_Receptive",
+      "English_Language": "Calm_Receptive",
+      "History": "Bored_Averse"
+    },
+    "weeks_1_2_baseline_states": [
+      "Engaged_Enthusiastic",
+      "Calm_Receptive",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 4,
+        "subject": "History",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S22_W04_D4_HIST"
+      },
+      {
+        "week": 5,
+        "subject": "Mathematics",
+        "activity_type": "Worksheet_Drill",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Bored_Averse",
+        "emotion_masking": false,
+        "episode_id": "EP_S22_W05_D1_MATH"
+      },
+      {
+        "week": 6,
+        "subject": "Mathematics",
+        "activity_type": "Pop_Quiz",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S22_W06_D1_MATH"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Recovery_To_Constructive",
+        "from_state": "Bored_Averse",
+        "to_state": "Engaged_Enthusiastic",
+        "emotion_masking": false,
+        "episode_id": "EP_S22_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_22_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Bored_Averse",
+        "valence_group": "Negative_Needs_Support",
+        "trigger_activities": [
+          "Worksheet_Drill",
+          "Afternoon_Lecture"
+        ],
+        "onset_week": 4,
+        "last_active_week": 7,
+        "active_weeks": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "week_8_recovery_observed": true,
+        "support_episodes_count": 4,
+        "emotion_masking_episodes_count": 0,
+        "mean_confidence": 0.6354,
+        "mean_mscam_audio_gate": 0.4357,
+        "pattern_salience_score": 0.475,
+        "evidence_episode_ids": [
+          "EP_S22_W04_D4_HIST",
+          "EP_S22_W05_D4_HIST",
+          "EP_S22_W06_D4_HIST",
+          "EP_S22_W07_D4_HIST"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [
+      "EP_S22_W05_D1_MATH"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S22_W05_D1_MATH) filtered as non-recurring.",
+      "Science": "Science (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Bored_Averse): Recurring Bored_Averse (Negative_Needs_Support) from onset Week 4 to Week 7 during Worksheet_Drill, Afternoon_Lecture, emotion_masking=0x; recovered to constructive engagement in Week 8. Evidence: EP_S22_W04_D4_HIST, EP_S22_W05_D4_HIST, EP_S22_W06_D4_HIST, EP_S22_W07_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_22 | Weeks 1-8] Weeks 1-2 Baseline: Engaged_Enthusiastic, Calm_Receptive. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Calm_Receptive, English_Language=Calm_Receptive, History=Bored_Averse. Overall Constructive Ratio: 84.4% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: in History (Worksheet_Drill, Afternoon_Lecture), shifted to recurring Bored_Averse (Negative_Needs_Support) starting at onset Week 4 through Week 7 without recurring emotion masking, followed by Week 8 recovery to constructive participation [Evidence: EP_S22_W04_D4_HIST, EP_S22_W05_D4_HIST, EP_S22_W06_D4_HIST, EP_S22_W07_D4_HIST]. Non-recurring fluctuations filtered: 1.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Bored_Averse",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 120.0,
+      "gsw_all_4_subject_cards_tokens": 116.0,
+      "reduction_vs_full_history_pct": 96.85,
+      "reduction_vs_top8_raw_rag_pct": 87.39
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 109,
+        "compression_ratio": 0.9618
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 111,
+        "compression_ratio": 0.9667
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 120,
+        "compression_ratio": 0.9685
+      }
+    ]
+  },
+  "Student_23": {
+    "student_id": "Student_23",
+    "actor_id": 23,
+    "gender": "M",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.5625,
+    "total_emotion_masking_episodes": 8,
+    "predominant_state_by_subject": {
+      "Mathematics": "Focused_Attentive",
+      "Science": "Confused_Startled",
+      "English_Language": "Calm_Receptive",
+      "History": "Confused_Startled"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Focused_Attentive",
+      "Confused_Startled"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 2,
+        "subject": "Science",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Focused_Attentive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": false,
+        "episode_id": "EP_S23_W02_D2_SCI"
+      },
+      {
+        "week": 2,
+        "subject": "History",
+        "activity_type": "Afternoon_Lecture",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Confused_Startled",
+        "emotion_masking": true,
+        "episode_id": "EP_S23_W02_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [
+      {
+        "pattern_id": "PAT_Student_23_HIST",
+        "subject": "History",
+        "is_primary_pattern": true,
+        "dominant_affect_state": "Confused_Startled",
+        "valence_group": "Neutral_Needs_Clarification",
+        "trigger_activities": [
+          "Afternoon_Lecture",
+          "Worksheet_Drill",
+          "Group_Discussion"
+        ],
+        "onset_week": 2,
+        "last_active_week": 8,
+        "active_weeks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 7,
+        "emotion_masking_episodes_count": 4,
+        "mean_confidence": 0.8075,
+        "mean_mscam_audio_gate": 0.6547,
+        "pattern_salience_score": 0.7491,
+        "evidence_episode_ids": [
+          "EP_S23_W02_D4_HIST",
+          "EP_S23_W03_D4_HIST",
+          "EP_S23_W04_D4_HIST",
+          "EP_S23_W05_D4_HIST",
+          "EP_S23_W06_D4_HIST",
+          "EP_S23_W07_D4_HIST"
+        ]
+      },
+      {
+        "pattern_id": "PAT_Student_23_SCIE",
+        "subject": "Science",
+        "is_primary_pattern": false,
+        "dominant_affect_state": "Confused_Startled",
+        "valence_group": "Neutral_Needs_Clarification",
+        "trigger_activities": [
+          "Group_Discussion",
+          "Lab_Experiment"
+        ],
+        "onset_week": 2,
+        "last_active_week": 8,
+        "active_weeks": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "week_8_recovery_observed": false,
+        "support_episodes_count": 7,
+        "emotion_masking_episodes_count": 4,
+        "mean_confidence": 0.7761,
+        "mean_mscam_audio_gate": 0.7139,
+        "pattern_salience_score": 0.6741,
+        "evidence_episode_ids": [
+          "EP_S23_W02_D2_SCI",
+          "EP_S23_W03_D2_SCI",
+          "EP_S23_W04_D2_SCI",
+          "EP_S23_W05_D2_SCI",
+          "EP_S23_W06_D2_SCI",
+          "EP_S23_W07_D2_SCI"
+        ]
+      }
+    ],
+    "filtered_transient_episode_ids": [],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Focused_Attentive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Confused_Startled): Recurring Confused_Startled (Neutral_Needs_Clarification) from onset Week 2 to Week 8 during Group_Discussion, Lab_Experiment, emotion_masking=4x (mean audio_gate=0.71). Evidence: EP_S23_W02_D2_SCI, EP_S23_W03_D2_SCI, EP_S23_W04_D2_SCI, EP_S23_W05_D2_SCI.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Confused_Startled): Recurring Confused_Startled (Neutral_Needs_Clarification) from onset Week 2 to Week 8 during Afternoon_Lecture, Worksheet_Drill, Group_Discussion, emotion_masking=4x (mean audio_gate=0.65). Evidence: EP_S23_W02_D4_HIST, EP_S23_W03_D4_HIST, EP_S23_W04_D4_HIST, EP_S23_W05_D4_HIST."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_23 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Focused_Attentive. Cross-Subject Predominant States: Mathematics=Focused_Attentive, Science=Confused_Startled, English_Language=Calm_Receptive, History=Confused_Startled. Overall Constructive Ratio: 56.2% (Total Masking Episodes: 8). Consolidated Longitudinal Pattern: in History (Afternoon_Lecture, Worksheet_Drill, Group_Discussion), shifted to recurring Confused_Startled (Neutral_Needs_Clarification) starting at onset Week 2 through Week 8 with 4 emotion-masking sessions (audio_gate=0.65) [Evidence: EP_S23_W02_D4_HIST, EP_S23_W03_D4_HIST, EP_S23_W04_D4_HIST, EP_S23_W05_D4_HIST]; in Science (Group_Discussion, Lab_Experiment), shifted to recurring Confused_Startled (Neutral_Needs_Clarification) starting at onset Week 2 through Week 8 with 4 emotion-masking sessions (audio_gate=0.71) [Evidence: EP_S23_W02_D2_SCI, EP_S23_W03_D2_SCI, EP_S23_W04_D2_SCI, EP_S23_W05_D2_SCI]. Non-recurring fluctuations filtered: 0.",
+    "pedagogical_focus_tag": "Needs_Pedagogical_Scaffolding_History_Confused_Startled",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3886.0,
+      "raw_top8_chunks_tokens": 971.5,
+      "gsw_entity_summary_tokens": 170.0,
+      "gsw_all_4_subject_cards_tokens": 138.0,
+      "reduction_vs_full_history_pct": 95.63,
+      "reduction_vs_top8_raw_rag_pct": 82.5
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 968,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9039
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1450,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9359
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1938,
+        "gsw_workspace_tokens": 164,
+        "compression_ratio": 0.9154
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2432,
+        "gsw_workspace_tokens": 168,
+        "compression_ratio": 0.9309
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2924,
+        "gsw_workspace_tokens": 168,
+        "compression_ratio": 0.9425
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3416,
+        "gsw_workspace_tokens": 168,
+        "compression_ratio": 0.9508
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3886,
+        "gsw_workspace_tokens": 170,
+        "compression_ratio": 0.9563
+      }
+    ]
+  },
+  "Student_24": {
+    "student_id": "Student_24",
+    "actor_id": 24,
+    "gender": "F",
+    "last_reconciled_week": 8,
+    "total_episodes_logged": 32,
+    "constructive_episode_ratio": 0.9375,
+    "total_emotion_masking_episodes": 0,
+    "predominant_state_by_subject": {
+      "Mathematics": "Engaged_Enthusiastic",
+      "Science": "Calm_Receptive",
+      "English_Language": "Calm_Receptive",
+      "History": "Calm_Receptive"
+    },
+    "weeks_1_2_baseline_states": [
+      "Calm_Receptive",
+      "Engaged_Enthusiastic",
+      "Focused_Attentive"
+    ],
+    "weekly_transitions": [
+      {
+        "week": 8,
+        "subject": "Science",
+        "activity_type": "Lab_Experiment",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Frustrated_Agitated",
+        "emotion_masking": false,
+        "episode_id": "EP_S24_W08_D2_SCI"
+      },
+      {
+        "week": 8,
+        "subject": "History",
+        "activity_type": "Group_Discussion",
+        "transition_type": "Onset_Shift_To_Support_Need",
+        "from_state": "Calm_Receptive",
+        "to_state": "Anxious_Stressed",
+        "emotion_masking": false,
+        "episode_id": "EP_S24_W08_D4_HIST"
+      }
+    ],
+    "consolidated_recurring_patterns": [],
+    "filtered_transient_episode_ids": [
+      "EP_S24_W08_D2_SCI",
+      "EP_S24_W08_D4_HIST"
+    ],
+    "subject_summaries": {
+      "Mathematics": "Mathematics (Predominant: Engaged_Enthusiastic): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "Science": "Science (Predominant: Calm_Receptive): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S24_W08_D2_SCI) filtered as non-recurring.",
+      "English_Language": "English_Language (Predominant: Calm_Receptive): Consistently constructive across Weeks 1-8 (0 support-need episodes).",
+      "History": "History (Predominant: Calm_Receptive): Predominantly constructive with 1 isolated transient fluctuation(s) (EP_S24_W08_D4_HIST) filtered as non-recurring."
+    },
+    "entity_specific_summary": "[GSW Entity Workspace: Student_24 | Weeks 1-8] Weeks 1-2 Baseline: Calm_Receptive, Engaged_Enthusiastic. Cross-Subject Predominant States: Mathematics=Engaged_Enthusiastic, Science=Calm_Receptive, English_Language=Calm_Receptive, History=Calm_Receptive. Overall Constructive Ratio: 93.8% (Total Masking Episodes: 0). Consolidated Longitudinal Pattern: No recurring negative affective shift detected across Weeks 1-8; Student_24 maintained stable constructive engagement (2 isolated daily fluctuations filtered as non-recurring).",
+    "pedagogical_focus_tag": "Consistent_Constructive_Monitoring",
+    "token_efficiency_stats": {
+      "raw_all_episodes_tokens": 3806.0,
+      "raw_top8_chunks_tokens": 951.5,
+      "gsw_entity_summary_tokens": 93.0,
+      "gsw_all_4_subject_cards_tokens": 96.0,
+      "reduction_vs_full_history_pct": 97.56,
+      "reduction_vs_top8_raw_rag_pct": 90.23
+    },
+    "weekly_token_trajectory": [
+      {
+        "week": 1,
+        "cumulative_episodes": 4,
+        "cumulative_raw_tokens": 478,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.8054
+      },
+      {
+        "week": 2,
+        "cumulative_episodes": 8,
+        "cumulative_raw_tokens": 958,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9029
+      },
+      {
+        "week": 3,
+        "cumulative_episodes": 12,
+        "cumulative_raw_tokens": 1430,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.935
+      },
+      {
+        "week": 4,
+        "cumulative_episodes": 16,
+        "cumulative_raw_tokens": 1908,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9513
+      },
+      {
+        "week": 5,
+        "cumulative_episodes": 20,
+        "cumulative_raw_tokens": 2382,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.961
+      },
+      {
+        "week": 6,
+        "cumulative_episodes": 24,
+        "cumulative_raw_tokens": 2854,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9674
+      },
+      {
+        "week": 7,
+        "cumulative_episodes": 28,
+        "cumulative_raw_tokens": 3336,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9721
+      },
+      {
+        "week": 8,
+        "cumulative_episodes": 32,
+        "cumulative_raw_tokens": 3806,
+        "gsw_workspace_tokens": 93,
+        "compression_ratio": 0.9756
+      }
+    ]
+  }
+}

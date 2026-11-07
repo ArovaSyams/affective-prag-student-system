@@ -20,7 +20,7 @@ Implementasi nyata sistem **Affective-Based Episodic RAG** untuk pemantauan peda
 - Label: 8 emosi -> `academic_affect_state` -> `valence_group`.
 - Catatan kelas longitudinal (`src/simulation/`) = simulasi 24 siswa virtual (`Student_01..24` <-> aktor `01..24`) menggunakan prediksi Out-of-Fold (OOF) M1 (`experiments/m1_results/m1_oof_predictions_cvt_mscam_fusion.json`).
 - Penyimpanan data & memori RAG: **100% di komputer lokal** (`data/processed_v2/` dan `data/local_memory/`).
-- Lokal: Python 3.11, PyTorch 2.7 CUDA, RTX 4050 6 GB.
+- Lingkungan Python utama pengguna (WAJIB DIPAKAI): **Conda environment `affective-prag-student-system`** (`C:\Users\wifqo\anaconda3\envs\affective-prag-student-system\python.exe`), RTX 4050 6 GB. Jangan gunakan global WindowsApps Python.
 - Bahasa komunikasi dengan pengguna: **Bahasa Indonesia**.
 - Bahasa kode, output LLM, prompt, label, laporan eksperimen & dasbor: **Inggris**.
 

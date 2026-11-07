@@ -1,0 +1,36 @@
+{
+  "phase": "Phase 4 - Module 2: Generative Semantic Workspace (GSW) Episodic Memory",
+  "elapsed_sec": 1.038,
+  "total_students_reconciled": 24,
+  "total_semantic_event_nodes": 768,
+  "total_gsw_rag_documents": 120,
+  "student_centroid_matrix_shape": [
+    24,
+    256
+  ],
+  "token_efficiency_metrics": {
+    "mean_raw_32_episodes_tokens": 3838.5,
+    "mean_naive_top8_chunks_tokens": 959.6,
+    "mean_gsw_entity_summary_tokens": 116.3,
+    "mean_reduction_vs_full_history_pct": 96.97,
+    "mean_reduction_vs_top8_rag_pct": 87.88,
+    "exceeds_paper_51pct_benchmark": true
+  },
+  "longitudinal_pattern_recovery_metrics": {
+    "overall_pattern_recovery_accuracy": 0.8333,
+    "trigger_student_sensitivity": 0.9,
+    "control_student_specificity": 0.75,
+    "mean_onset_week_mae": 0.0,
+    "total_transient_fluctuations_filtered": 74
+  },
+  "output_files": {
+    "operator_nodes_jsonl": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\2_gsw_workspaces\\operator_semantic_nodes.jsonl",
+    "student_workspaces_json": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\2_gsw_workspaces\\student_gsw_workspaces.json",
+    "gsw_entity_summaries_jsonl": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\2_gsw_workspaces\\gsw_entity_summaries.jsonl",
+    "naive_raw_chunks_jsonl": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\2_gsw_workspaces\\naive_raw_episode_chunks.jsonl",
+    "student_centroids_npy": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\data\\local_memory\\2_gsw_workspaces\\gsw_student_centroids_256d.npy",
+    "student_summary_table_csv": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase4_gsw\\gsw_student_summary_table.csv",
+    "token_reduction_plot": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase4_gsw\\gsw_token_reduction_comparison.png",
+    "weekly_consolidation_plot": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase4_gsw\\gsw_weekly_consolidation_curve.png"
+  }
+}
