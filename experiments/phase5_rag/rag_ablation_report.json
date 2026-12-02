@@ -1,0 +1,81 @@
+{
+  "phase": "Phase 5 - Module 3: Local Affective-Episodic RAG Ablation",
+  "llm_backend": "ollama",
+  "llm_model": "qwen2.5:3b",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "faiss_enabled": true,
+  "questions_per_variant": 120,
+  "total_evaluated_predictions": 480,
+  "elapsed_sec": 1250.15,
+  "summary_by_variant": [
+    {
+      "variant": "V1_Pure_Dense_Naive",
+      "num_queries": 120,
+      "mean_context_tokens": 983.9,
+      "mean_retrieval_ms": 37.43,
+      "mean_generation_ms": 2959.1,
+      "student_entity_precision_pct": 27.92,
+      "key_fact_match_pct": 47.27,
+      "semantic_similarity_pct": 80.34,
+      "rouge_l_f1_pct": 14.0,
+      "masking_student_key_fact_pct": 45.02,
+      "masking_query_accuracy_pct": 72.92,
+      "citation_grounding_pct": 99.84,
+      "non_clinical_safety_pct": 100.0,
+      "token_reduction_vs_v2_naive_pct": -0.86
+    },
+    {
+      "variant": "V2_Filtered_Naive_Top8",
+      "num_queries": 120,
+      "mean_context_tokens": 975.5,
+      "mean_retrieval_ms": 39.52,
+      "mean_generation_ms": 2871.2,
+      "student_entity_precision_pct": 100.0,
+      "key_fact_match_pct": 58.79,
+      "semantic_similarity_pct": 81.61,
+      "rouge_l_f1_pct": 14.84,
+      "masking_student_key_fact_pct": 53.95,
+      "masking_query_accuracy_pct": 83.33,
+      "citation_grounding_pct": 96.92,
+      "non_clinical_safety_pct": 100.0,
+      "token_reduction_vs_v2_naive_pct": 0.0
+    },
+    {
+      "variant": "V3_Visual_Only_GSW",
+      "num_queries": 120,
+      "mean_context_tokens": 158.0,
+      "mean_retrieval_ms": 51.09,
+      "mean_generation_ms": 2332.2,
+      "student_entity_precision_pct": 100.0,
+      "key_fact_match_pct": 56.14,
+      "semantic_similarity_pct": 82.96,
+      "rouge_l_f1_pct": 17.53,
+      "masking_student_key_fact_pct": 34.27,
+      "masking_query_accuracy_pct": 0.0,
+      "citation_grounding_pct": 95.56,
+      "non_clinical_safety_pct": 100.0,
+      "token_reduction_vs_v2_naive_pct": 83.8
+    },
+    {
+      "variant": "V4_Full_Affective_GSW",
+      "num_queries": 120,
+      "mean_context_tokens": 175.6,
+      "mean_retrieval_ms": 26.26,
+      "mean_generation_ms": 2437.3,
+      "student_entity_precision_pct": 100.0,
+      "key_fact_match_pct": 88.02,
+      "semantic_similarity_pct": 85.73,
+      "rouge_l_f1_pct": 22.56,
+      "masking_student_key_fact_pct": 89.86,
+      "masking_query_accuracy_pct": 91.67,
+      "citation_grounding_pct": 100.0,
+      "non_clinical_safety_pct": 100.0,
+      "token_reduction_vs_v2_naive_pct": 82.0
+    }
+  ],
+  "output_files": {
+    "predictions_jsonl": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase5_rag\\rag_ablation_predictions.jsonl",
+    "summary_csv": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase5_rag\\rag_ablation_summary.csv",
+    "by_query_type_csv": "C:\\Users\\wifqo\\PycharmProjects\\affective-prag-student-system\\experiments\\phase5_rag\\rag_ablation_by_query_type.csv"
+  }
+}

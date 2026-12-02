@@ -1,0 +1,5 @@
+variant,num_queries,mean_context_tokens,mean_retrieval_ms,mean_generation_ms,student_entity_precision_pct,key_fact_match_pct,semantic_similarity_pct,rouge_l_f1_pct,masking_student_key_fact_pct,masking_query_accuracy_pct,citation_grounding_pct,non_clinical_safety_pct,token_reduction_vs_v2_naive_pct
+V1_Pure_Dense_Naive,120,983.9,37.43,2959.1,27.92,47.27,80.34,14.0,45.02,72.92,99.84,100.0,-0.86
+V2_Filtered_Naive_Top8,120,975.5,39.52,2871.2,100.0,58.79,81.61,14.84,53.95,83.33,96.92,100.0,0.0
+V3_Visual_Only_GSW,120,158.0,51.09,2332.2,100.0,56.14,82.96,17.53,34.27,0.0,95.56,100.0,83.8
+V4_Full_Affective_GSW,120,175.6,26.26,2437.3,100.0,88.02,85.73,22.56,89.86,91.67,100.0,100.0,82.0

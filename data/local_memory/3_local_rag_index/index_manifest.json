@@ -1,0 +1,35 @@
+{
+  "embedder_backend": "bge",
+  "embed_model_name": "BAAI/bge-small-en-v1.5",
+  "embedding_dim": 384,
+  "faiss_enabled": true,
+  "device": "cpu",
+  "build_elapsed_sec": 60.018,
+  "visual_only_gsw_pattern_recovery_accuracy": 0.4167,
+  "indexes": {
+    "gsw_affective": {
+      "index_name": "gsw_affective",
+      "num_documents": 120,
+      "embedding_dim": 384,
+      "faiss_file": "gsw_affective.faiss",
+      "embeddings_file": "gsw_affective_embeddings.npy",
+      "metadata_file": "gsw_affective_meta.jsonl"
+    },
+    "gsw_visual_only": {
+      "index_name": "gsw_visual_only",
+      "num_documents": 120,
+      "embedding_dim": 384,
+      "faiss_file": "gsw_visual_only.faiss",
+      "embeddings_file": "gsw_visual_only_embeddings.npy",
+      "metadata_file": "gsw_visual_only_meta.jsonl"
+    },
+    "naive_chunks": {
+      "index_name": "naive_chunks",
+      "num_documents": 768,
+      "embedding_dim": 384,
+      "faiss_file": "naive_chunks.faiss",
+      "embeddings_file": "naive_chunks_embeddings.npy",
+      "metadata_file": "naive_chunks_meta.jsonl"
+    }
+  }
+}
